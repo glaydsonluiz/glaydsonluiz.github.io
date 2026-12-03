@@ -21,7 +21,7 @@ jobs:
               for n in range(4):
                   try:
                       with urllib.request.urlopen(url,timeout=90) as r: data=r.read()
-                      if not (data.startswith(b'\x89PNG') or b'<svg' in data[:1000] or data.startswith(b'\xff\xd8') or data[:4]==b'RIFF'): raise ValueError('Formato incorreto')
+                      if not (data.startswith(b'\x89PNG') or b'<svg' in data[:1000] or data.startswith(b'\xff\xd8') or data[:4]==b'RIFF' or data[4:8]==b'ftyp' or data[:3]==b'GIF' or data.lstrip().startswith(b'<?xml')): raise ValueError(str(path)+': '+repr(data[:100]))
                       path.write_bytes(data)
                       return
                   except Exception:
