@@ -1,0 +1,37 @@
+name: Importar imagens do redesign
+on:
+  push:
+    paths: ['.github/workflows/imagens.yml']
+permissions:
+  contents: write
+jobs:
+  imagens:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar artes e conferir formatos
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p media
+          python3 - <<'PY'
+          import pathlib, urllib.request, concurrent.futures, time
+          def save(path):
+              url = 'https://www.figma.com/api/mcp/asset/' + path.name
+              for n in range(4):
+                  try:
+                      with urllib.request.urlopen(url,timeout=90) as r: data=r.read()
+                      if not (data.startswith(b'\x89PNG') or b'<svg' in data[:1000] or data.startswith(b'\xff\xd8') or data[:4]==b'RIFF'): raise ValueError('Formato incorreto')
+                      path.write_bytes(data)
+                      return
+                  except Exception:
+                      if n==3: raise
+                      time.sleep(2**n)
+          paths = [pathlib.Path('media', name) for name in '''4ef28155-8cdf-491b-9902-0404ec92988e.png 9316e98d-0f16-4958-8762-466e8c52541e.png a5415349-b66e-4136-9f7a-d392124b152f.png 57d1c313-4970-4de6-a76d-660702f1ade7.png 624d2eec-2752-4027-824c-f5e51b0e4e46.png feab44b6-5795-4c89-9b98-15eb5d2f8dd0.png 0c043227-d2ad-4aec-a5f6-72290d4cca3b.png 65b2dfa6-7cc7-4207-93f0-1b3416178604.png 73f131b8-0510-4eee-8be9-6898321288c4.png 3881fc8e-5946-4f4a-b0df-fc5afc30fb20.png 7142d7e8-ffc8-424d-b470-1532d4aff93f.png 4b0e4816-4e63-4acb-9b4b-97153d5c06c4.svg 077f83f5-877c-4802-b2cd-45ea4c54562e.svg 237c6ce3-bcc2-49bd-be61-12c383e34b87.svg 0b0ffa20-efb8-4827-96e5-d39eff8d2b2e.png a07ed659-fb38-4b14-a8d5-8248c915be1d.png 420eb067-7a05-41be-8a57-8379893a1092.png 349ca928-86bf-4fe7-b676-4f1e6c270567.png d83c96c2-978b-4167-b7bc-5ee3d6f1f9e1.png ca1899b6-7937-48e9-9b80-5e2355a3f8a0.png 1f05fae4-c48f-41fc-a195-527673b09236.png 5ad45943-5047-4aca-abea-449ac96b0427.png dafc9d55-4ce5-4cea-a635-c5541d031b4c.png e070c4e1-6d52-4c2b-b86d-1ac1cae15eeb.png 19fb5da7-4ca5-4b29-a227-7fbf441a6e36.png c2c004f4-54a1-41d6-a6b8-620d98d76e9a.svg d92dc942-5de1-486f-a369-e644ab820aa9.svg 17fe43bb-03c5-439c-87ce-961bc9b4391f.svg 6761adcf-e2b6-4303-9df4-14992f569f31.svg 30e60680-a1a0-415a-95ae-584d9813cfee.png 6a37d692-95b2-4dae-8e3d-26e6f6ad0d10.svg 44167a47-ca43-4061-8653-9876ac234984.svg 38f6e32e-496c-442a-8cef-d3d69344d713.png c68670ac-7e12-43f8-a2a0-adbc2a504a9a.svg 813cc88d-a43a-495b-a388-108c965b0ba8.png 50278395-36f9-4a0d-a63b-33d6e81faa25.svg 874a1a9f-6830-410e-a3a4-a78be353b336.png 8d582cf4-c41e-41f0-bfbd-430cd4b726e1.png cbe1525c-9ff6-4990-9e6c-5af29a3fd6b6.png 7111a5cc-9ab3-4d22-afe5-d415e27bd56e.png 1ff2d009-9494-4a84-af9d-1285cc698652.png bbfeb284-a48d-4813-bc81-fb08dafe484b.png 194efc6c-8512-471b-ad9d-be410a743d47.svg 5c57d1f1-ed50-4e08-958a-9aa74115ff52.svg 41054c33-84a6-4062-8b35-189b8a05c58c.png 65ffd223-c76d-44e4-b9fd-e93d2bbe4247.png b5347ec2-d483-4916-a174-264f3319315d.png a6f90999-f7b9-4d17-8a8b-ce2fccc62d77.png 8ca91144-325c-4722-943e-cb0c3a7c9f2f.svg 354723fe-fd82-4e1a-a959-72cd1dd8e72d.svg c9abb350-2f44-4987-bc0f-d77f066ad851.png 80d1cba6-a8bf-4ba2-adcb-61d963e835df.png 812dd2b6-72fa-40e0-bf88-dcd6ddcabc7d.png eeebc4e1-d615-4e78-8067-209a53ae5648.png bd89b46d-8fb6-4fec-9bce-cd80d5c6b769.svg ba10701f-d1ee-4940-8394-2e66c30ff1a5.svg 51f2d84d-f016-4d42-85bd-8ffa7a4eb2ed.png c4ba1add-195c-4b71-b3f1-cdc597eeab6f.png 7009e22a-967a-4943-975b-54eb1b13115b.svg 4525452f-67cd-423b-938f-8914b747f8d2.svg e235ec73-7cae-40a9-8a9d-2014cfc289c4.svg e20e2350-05b7-4b27-8281-5231eaf7157e.svg fc762530-4e44-446b-8fe4-d5eb22984fd5.png 15237a94-f18d-4fff-a203-209c8406b64e.png b78565bc-576a-458b-a3ea-949ee0f975f7.svg 3f4ac201-7c88-4fb9-b20f-b60aede6d936.svg a91ec302-cc1d-4628-8d6c-82a080fd0abd.svg bf3ac68b-6c6c-46b2-95dd-2a5ab4c2d048.svg 5307cf37-869c-4044-906c-bb251e4bcb7b.png 6ea063b2-5e76-41e5-98a0-44aa961cf9ec.png ead8a145-d307-4662-bd3d-024260be46be.png 9e516b0b-70d1-4637-a447-229ddf134c40.png e2b358ee-1d49-41ce-9bfa-49fe8f18c3eb.png a9f34d19-72c4-4d7c-9e99-5727f40a8f79.png edf23194-1bb6-45fc-8d43-1800d487eb80.png 7a46f6f0-eb25-40e4-8e62-2cbfc31becca.svg d474131b-d64a-4b37-9ea2-e8a2ae8fbbf3.svg cd388ed8-6e91-41e0-a539-68b0d7324b25.svg 1aecc36d-4cc5-4458-873a-bcc93336497a.svg 3599da92-bfb5-4779-9589-0344a37e7fa0.svg 72b6a545-4629-4986-8852-89cf91812f91.svg 243a4932-089b-4f9e-aac1-b0b6ff82defa.png 5c7ca7db-55b3-4c9d-9ebd-fbdc7deb815d.png 24205b6c-fa8f-4bad-8f7f-84621848dedd.png f1708764-0ef9-4583-bedf-232913673089.png 18af26c1-c266-49bf-a412-356de9e95966.png 42b1e6e6-e060-4a73-b559-4917003fe709.svg 858a1c5a-cc6a-4850-ac77-6f4db653fad8.svg cbe51544-4a86-4458-a7cb-f357e35460d6.svg 344584ba-656d-46d5-af70-2b829f1c75e3.svg 31f9620d-dee4-4906-8395-dc56d81f0546.svg 1404ac8e-1fef-4b69-9167-2c21b3c585d6.svg e40ee9f3-6918-4725-b2c3-f058307d9fb8.svg 247eba7a-7a53-4b11-a395-ee6cf42fe1f1.svg e33b6b5c-57c7-49ba-a0fd-c68744ed2e96.svg'''.split()]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool: list(pool.map(save,paths))
+          PY
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add media
+          git commit -m "Incluir imagens e ícones do redesign do Figma"
+          git push
