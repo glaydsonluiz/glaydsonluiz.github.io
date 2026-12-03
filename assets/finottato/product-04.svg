@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="213.5" height="213.5" viewBox="0 0 213.5 213.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Image Mask Group">
+<mask id="mask0_0_38" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="214" height="214">
+<g id="Asset Group">
+<path id="Icon Vector" fill-rule="evenodd" clip-rule="evenodd" d="M0 0H213.5V213.5H0V0Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_0_38)">
+<path id="Icon Vector_2" d="M101.837 -36.5427C92.5729 -45.8068 77.5528 -45.8068 68.2887 -36.5427L39.4335 -7.68744C15.4059 -15.5884 -0.558309 -15.5884 -8.45928 -7.68744C-16.3603 0.213533 -18.9026 18.7201 -16.0864 47.8324L-36.5427 68.2887C-45.8068 77.5528 -45.8068 92.5729 -36.5427 101.837L68.2887 206.668C77.5528 215.932 92.5729 215.932 101.837 206.668L206.668 101.837C215.932 92.5729 215.932 77.5528 206.668 68.2887L101.837 -36.5427Z" fill="black"/>
+</g>
+</g>
+</svg>

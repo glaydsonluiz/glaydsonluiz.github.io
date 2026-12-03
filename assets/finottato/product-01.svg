@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="259.25" height="259.25" viewBox="0 0 259.25 259.25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Image Mask Group">
+<mask id="mask0_0_70" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="260" height="260">
+<g id="Asset Group">
+<path id="Icon Vector" d="M259.25 0H0V259.25H259.25V0Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_0_70)">
+<path id="Icon Vector_2" d="M84.9602 259.25C181.218 259.25 259.25 181.218 259.25 84.9602C259.25 -11.2974 181.218 -89.3296 84.9602 -89.3296C-11.2974 -89.3296 -89.3296 -11.2974 -89.3296 84.9602C-89.3296 181.218 -11.2974 259.25 84.9602 259.25Z" fill="white"/>
+</g>
+</g>
+</svg>

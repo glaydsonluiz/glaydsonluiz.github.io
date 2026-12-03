@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR" data-lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfólio de Glaydson de Castro: Product Design, Design Systems, Direção de Arte e Visual Design." />
+    <meta name="theme-color" content="#111111" />
+    <title>Glaydson de Castro | Product Designer & Art Director</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=2026-11-13-case-colors" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content" data-ui="skip">Ir para o conteúdo</a>
+    <header class="site-header" id="site-header" data-tone="dark">
+      <a class="identity" href="#home" aria-label="Glaydson de Castro, início">
+        <span class="wordmark" aria-hidden="true"><span class="wordmark-main">castro</span><span class="wordmark-sub">.design</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span class="sr-only">Menu</span></button>
+      <nav class="nav" id="primary-navigation" aria-label="Navegação principal">
+        <a href="#work" data-ui="navWork">Trabalhos</a>
+        <a href="#visual" data-ui="navVisual">Visual</a>
+        <a href="#experience" data-ui="navAbout">Trajetória</a>
+        <a href="#contact" data-ui="navContact">Contato</a>
+      </nav>
+      <button class="language-toggle" type="button" aria-label="Change language">PT / EN</button>
+    </header>
+    <main id="content" tabindex="-1">
+      <div id="home-view">
+        <section class="hero hero-editorial" id="home" data-tone="dark" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="hero-kicker" data-ui="heroKicker">Product Designer + Diretor de Arte</p>
+            <h1 id="hero-title" class="hero-title" data-ui="heroTitle">Eu sou o <span>Castro.</span></h1>
+            <p class="hero-lead" data-ui="heroLead">Designer com mais de 15 anos de experiência em produto digital, UX/UI e direção de arte.</p>
+            <div class="hero-actions">
+              <a class="hero-primary" href="#work" data-ui="heroLink">Ver meus trabalhos</a>
+            </div>
+          </div>
+          <figure class="hero-portrait">
+            <img src="./assets/glaydson-hero.jpg" alt="Retrato de Glaydson de Castro" width="2400" height="1371" fetchpriority="high" decoding="async" />
+          </figure>
+        </section>
+        <section class="proof-strip" aria-label="Resultados em destaque" data-tone="dark">
+          <a href="#case/sicredi"><strong>R$ 6 mi</strong><span data-ui="proofSicredi">em vendas nos primeiros 6 meses do MVP de Consórcios Sicredi</span></a>
+          <a href="#case/finottato"><strong>186</strong><span data-ui="proofFinottato">interfaces responsivas reunidas em um design system</span></a>
+          <div><strong>15+</strong><span data-ui="proofYears">anos em produto digital, direção de arte e design visual</span></div>
+        </section>
+        <section class="work section" id="work" data-tone="light" aria-labelledby="work-title">
+          <header class="section-heading">
+            <h2 id="work-title" data-ui="workTitle">Trabalhos que unem estratégia e execução.</h2>
+            <p data-ui="workIntro">Atuo em produto digital, sistemas de design e direção de arte. Cada projeto apresenta o contexto, as principais decisões e os resultados alcançados.</p>
+          </header>
+          <ul class="work-areas" aria-label="Áreas de atuação"><li data-ui="workArea1">Produto digital e UX/UI</li><li data-ui="workArea2">Design systems</li><li data-ui="workArea3">Identidade e direção de arte</li></ul>
+          <div class="filter-row"><div class="filters" role="group" aria-label="Filtrar projetos"></div><p class="filter-status" aria-live="polite"></p></div>
+          <div class="project-list" id="project-list"></div>
+        </section>
+        <section class="visual section" id="visual" data-tone="dark" aria-labelledby="visual-title">
+          <header class="section-heading inverse">
+            <h2 id="visual-title" data-ui="visualTitle">Expressão visual também é estratégia.</h2>
+            <p data-ui="visualIntro">Direção de arte, identidade, campanhas e design editorial compõem a mesma prática: criar forma com intenção e consistência.</p>
+          </header>
+          <div class="visual-grid" id="visual-grid"></div>
+        </section>
+        <section class="experience section" id="experience" data-tone="dark" aria-labelledby="experience-title">
+          <header class="section-heading">
+            <h2 id="experience-title" data-ui="experienceTitle">Uma trajetória integrada, não uma coleção de cargos.</h2>
+            <p data-ui="experienceIntro">Experiência em serviços financeiros, produtos digitais, sistemas de design e comunicação visual, com atuação entre estratégia, execução e qualidade de implementação.</p>
+          </header>
+          <div class="experience-layout"><p class="experience-statement" data-ui="experienceBody">A base em direção de arte acrescenta precisão visual ao trabalho de produto. A experiência em UX acrescenta contexto, método e mensuração ao trabalho visual.</p><ol class="timeline" id="timeline"></ol></div>
+        </section>
+        <section class="contact section" id="contact" data-tone="dark" aria-labelledby="contact-title">
+          <h2 id="contact-title" data-ui="contactTitle">Vamos criar algo relevante?</h2>
+          <p data-ui="contactBody">Disponível para conversas sobre Product Design, Design Systems, direção de arte e visual design.</p>
+          <a class="contact-link" href="mailto:glaydsonluiz@icloud.com" data-ui="contactLink">Iniciar uma conversa <span aria-hidden="true">↗</span></a>
+          <div class="contact-meta"><span>Brasil</span><a href="https://www.linkedin.com/in/imglaydson" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://www.behance.net/glaydson" target="_blank" rel="noreferrer">Behance ↗</a></div>
+        </section>
+      </div>
+      <article class="case-view" id="case-view" hidden aria-live="polite"></article>
+    </main>
+  <script src="./app.js?v=2026-11-13-case-colors"></script>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6434e944aee388e',t:'MTc5NjMwODYyMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6434e944aee388e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
