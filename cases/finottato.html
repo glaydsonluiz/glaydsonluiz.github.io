@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Case Portal Finottato — Design System com 44 variáveis, 62 páginas e 186 interfaces responsivas." />
+  <title>Portal Finottato — Glaydson de Castro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="../trabalhos.html" data-transition-label="Trabalhos">← Voltar aos trabalhos</a>
+      <nav class="site-header__nav">
+        <a class="nav-link" href="../trabalhos.html" data-transition-label="Trabalhos">UX/UI <span class="count">(6)</span></a>
+        <a class="nav-link" href="../index.html#visual" data-transition-label="Visual Design">Visual Design <span class="count">(10)</span></a>
+        <a class="nav-link" href="../sobre.html" data-transition-label="Mais sobre mim">Mais sobre mim</a>
+      </nav>
+      <div class="site-header__actions">
+        <span class="lang-switch"><strong>PT</strong> / EN</span>
+        <a class="header-cta" href="mailto:glaydsonluiz@icloud.com">Enviar e-mail ↗</a>
+      </div>
+      <button class="menu-btn" type="button" data-menu-open aria-expanded="false">Menu</button>
+    </div>
+  </header>
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress__bar"></div></div>
+
+  <aside class="drawer-menu" id="drawer-menu">
+    <div class="drawer-menu__top">
+      <span class="site-header__brand">©GlaydsonCastro</span>
+      <button class="menu-btn" style="display:inline-flex" type="button" data-menu-close>Fechar</button>
+    </div>
+    <nav class="drawer-menu__links">
+      <a href="../index.html" data-transition-label="Início">Início</a>
+      <a href="../trabalhos.html" data-transition-label="Trabalhos">UX/UI <span class="count">(6)</span></a>
+      <a href="../sobre.html" data-transition-label="Mais sobre mim">Mais sobre mim</a>
+    </nav>
+    <div class="drawer-menu__bottom">
+      <a class="btn btn--lime" href="mailto:glaydsonluiz@icloud.com">Enviar e-mail para Glaydson</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__tags hero-enter">
+          <span class="eyebrow">[ Product Design · Design System ]</span>
+          <span class="pill-lime">62 PÁGINAS · 186 INTERFACES · 3 BREAKPOINTS</span>
+        </div>
+        <h1 class="case-hero__title hero-enter-2">Portal Finottato</h1>
+        <p class="case-hero__lead hero-enter-3">
+          Transformação de um site institucional fragmentado em uma plataforma unificada de negócios, sustentada por um Design System vivo com 44 variáveis, padrões responsivos e documentação completa em ~3 meses.
+        </p>
+        <div class="case-meta-grid hero-enter-3">
+          <div class="case-meta-item"><span class="eyebrow">[ Cliente ]</span><span class="case-meta-item__val">Finottato Revestimentos</span></div>
+          <div class="case-meta-item"><span class="eyebrow">[ Papel ]</span><span class="case-meta-item__val">Product Designer · Design System</span></div>
+          <div class="case-meta-item"><span class="eyebrow">[ Escala ]</span><span class="case-meta-item__val">62 páginas · 186 telas</span></div>
+          <div class="case-meta-item"><span class="eyebrow">[ Breakpoints ]</span><span class="case-meta-item__val">Desktop · Tablet · Mobile</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-hero-visual">
+      <div class="container">
+        <div class="media-frame" data-reveal="image">
+          <img src="../assets/finottato/finottato-home.jpg" alt="Portal Finottato — Home V2" />
+        </div>
+        <p class="media-caption">Nova Home — Portal Finottato com arquitetura orientada a negócios e especificação técnica</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container editorial-split" style="margin-bottom:0" data-reveal>
+        <div>
+          <span class="eyebrow">[ Contexto ]</span>
+          <h2 class="section-title" style="margin-top:8px">De um site fragmentado a uma plataforma única.</h2>
+        </div>
+        <p class="section-subtitle">
+          Produtos, conteúdo institucional, suporte técnico, Universidade Finottato e oportunidades comerciais estavam espalhados em fluxos desconexos. Unificamos toda a arquitetura em blocos universais reutilizáveis, prontos para manutenção contínua.
+        </p>
+      </div>
+    </section>
+
+    <!-- DESIGN SYSTEM EVIDENCE (Matches our refined 2x2 Figma 168:353!) -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Foundations, Tokens & Atomic Design ]</span>
+          <h2 class="section-title">Da fundação à interface: 44 variáveis conectadas a componentes reais.</h2>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:32px" data-stagger>
+          <div class="ds-card">
+            <div class="ds-card__top">
+              <h3 class="ds-card__title">Cores semânticas</h3>
+              <span class="pill-lime">11 variáveis</span>
+            </div>
+            <p class="ds-card__mono">background/page · text/primary · action/primary · status/danger</p>
+          </div>
+          <div class="ds-card">
+            <div class="ds-card__top">
+              <h3 class="ds-card__title">Escala de espaço</h3>
+              <span class="pill-lime">12 variáveis</span>
+            </div>
+            <p class="ds-card__mono">4 · 8 · 12 · 16 · 20 · 24 · 32 · 40px</p>
+          </div>
+          <div class="ds-card">
+            <div class="ds-card__top">
+              <h3 class="ds-card__title">Escala de raio</h3>
+              <span class="pill-lime">4 variáveis</span>
+            </div>
+            <p class="ds-card__mono">sm 4 · md 8 · lg 16 · pill 999px</p>
+          </div>
+          <div class="ds-card">
+            <div class="ds-card__top">
+              <h3 class="ds-card__title">Primitives</h3>
+              <span class="pill-lime">17 variáveis</span>
+            </div>
+            <p class="ds-card__mono">color/* · typography/* (Work Sans) · sizing/*</p>
+          </div>
+        </div>
+
+        <div class="grid-2" data-stagger>
+          <div>
+            <div class="media-frame"><img src="../assets/finottato/finottato-ds.jpg" alt="Foundations: cores semânticas e escala Work Sans" loading="lazy" /></div>
+            <p class="media-caption">Foundations: cores semânticas e escala Work Sans (Figma DS)</p>
+          </div>
+          <div>
+            <div class="media-frame"><img src="../assets/finottato/finottato-simulator.jpg" alt="Simulador de ambientes: pisos vinílicos por espaço" loading="lazy" /></div>
+            <p class="media-caption">Simulador de ambientes: pisos vinílicos por espaço</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container editorial-split" style="align-items:center;margin-bottom:0">
+        <div data-reveal style="display:flex;flex-direction:column;gap:24px">
+          <div>
+            <span class="eyebrow">[ Escala & Entrega ]</span>
+            <h2 class="section-title" style="margin-top:8px">62 páginas, 186 interfaces e um sistema documentado.</h2>
+          </div>
+          <div class="grid-3">
+            <div class="ds-card ds-card--subtle"><span class="metric-val">62</span><span class="ds-card__body">páginas mapeadas</span></div>
+            <div class="ds-card ds-card--subtle"><span class="metric-val">186</span><span class="ds-card__body">telas responsivas</span></div>
+            <div class="ds-card ds-card--subtle"><span class="metric-val">3</span><span class="ds-card__body">breakpoints</span></div>
+          </div>
+        </div>
+        <div class="media-frame" data-reveal="image">
+          <img src="../assets/finottato/finottato-mobile-card.jpg" alt="Finottato Mobile Product Card" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="next-case-band">
+      <div class="container" data-reveal>
+        <div class="next-case-card">
+          <div class="next-case-card__info">
+            <span class="next-case-card__eyebrow">[ PRÓXIMO CASE ]</span>
+            <h2 class="next-case-card__title">Agrovia Smart Farming: Web Design para agritech</h2>
+          </div>
+          <a class="btn btn--lime" href="./agrovia.html" data-transition-label="Agrovia Smart Farming">
+            Ler próximo case
+            <svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="site-footer__copy">©2026 Glaydson de Castro · Brasil</span>
+      <div class="site-footer__links">
+        <a href="mailto:glaydsonluiz@icloud.com">glaydsonluiz@icloud.com</a>
+        <a href="https://www.linkedin.com/in/imglaydson" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="https://www.behance.net/glaydson" target="_blank" rel="noreferrer">Behance ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

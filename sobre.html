@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Trajetória, método de trabalho, competências e contribuição de Glaydson de Castro — Product Designer Sênior." />
+  <title>Mais sobre mim — Glaydson de Castro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="./index.html" data-transition-label="Início">← Voltar para o início</a>
+      <nav class="site-header__nav" aria-label="Navegação principal">
+        <a class="nav-link" href="./trabalhos.html" data-transition-label="Trabalhos">UX/UI <span class="count">(6)</span></a>
+        <a class="nav-link" href="./index.html#visual" data-transition-label="Visual Design">Visual Design <span class="count">(10)</span></a>
+        <a class="nav-link is-active" href="./sobre.html" data-transition-label="Mais sobre mim">Mais sobre mim</a>
+      </nav>
+      <div class="site-header__actions">
+        <span class="lang-switch"><strong>PT</strong> / EN</span>
+        <a class="header-cta" href="mailto:glaydsonluiz@icloud.com">Enviar e-mail ↗</a>
+      </div>
+      <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="drawer-menu">Menu</button>
+    </div>
+  </header>
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress__bar"></div></div>
+
+  <aside class="drawer-menu" id="drawer-menu" aria-label="Menu mobile">
+    <div class="drawer-menu__top">
+      <span class="site-header__brand">©GlaydsonCastro</span>
+      <button class="menu-btn" style="display:inline-flex" type="button" data-menu-close>Fechar</button>
+    </div>
+    <nav class="drawer-menu__links">
+      <a href="./index.html" data-transition-label="Início">Início</a>
+      <a href="./trabalhos.html" data-transition-label="Trabalhos">UX/UI <span class="count">(6)</span></a>
+      <a href="./sobre.html" data-transition-label="Mais sobre mim">Mais sobre mim</a>
+    </nav>
+    <div class="drawer-menu__bottom">
+      <a class="btn btn--lime" href="mailto:glaydsonluiz@icloud.com">Enviar e-mail para Glaydson</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- HERO -->
+    <section class="section">
+      <div class="container editorial-split" style="align-items:center;margin-bottom:0">
+        <div class="hero-enter" style="display:flex;flex-direction:column;gap:20px">
+          <span class="eyebrow">[ Mais sobre mim · 15+ anos de prática ]</span>
+          <h1 class="case-hero__title" style="margin-bottom:0">Produto digital com rigor de sistema e olho de direção de arte.</h1>
+          <p class="section-subtitle">
+            Sou Glaydson de Castro, Product Designer Sênior com trajetória entre serviços financeiros, B2B/B2C, Design Systems e direção de arte. Atuo conectando discovery, pesquisa, prototipação e entrega em código com times multidisciplinares.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
+            <a class="btn btn--lime" href="mailto:glaydsonluiz@icloud.com">
+              Enviar e-mail para Glaydson
+              <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--outline" href="./trabalhos.html" data-transition-label="Trabalhos">
+              Explorar estudos de caso
+              <svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="media-frame hero-enter-2" style="aspect-ratio:4/3">
+          <img src="./assets/glaydson-hero.jpg" alt="Glaydson de Castro" style="width:100%;height:100%;object-fit:cover" />
+        </div>
+      </div>
+    </section>
+
+    <!-- MÉTODO DE TRABALHO -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Método de Trabalho ]</span>
+          <h2 class="section-title">Do problema ambíguo até a interface em produção.</h2>
+        </div>
+        <div class="grid-4" data-stagger>
+          <div class="ds-card">
+            <span class="pill-lime">01 · DISCOVERY</span>
+            <h3 class="ds-card__title">Evidência antes da tela</h3>
+            <p class="ds-card__body">Entrevistas, dados de funil, benchmark e workshops de alinhamento com negócio, jurídico e tecnologia.</p>
+          </div>
+          <div class="ds-card">
+            <span class="pill-lime">02 · ARQUITETURA</span>
+            <h3 class="ds-card__title">Fluxos sem atrito</h3>
+            <p class="ds-card__body">Mapeamento ponta a ponta, regras de negócio traduzidas em linguagem simples e tagueamento de eventos desde o fluxo.</p>
+          </div>
+          <div class="ds-card">
+            <span class="pill-lime">03 · DESIGN SYSTEM</span>
+            <h3 class="ds-card__title">Escala e consistência</h3>
+            <p class="ds-card__body">Tokens semânticos, componentes responsivos em múltiplos de 8px e documentação viva para design e engenharia.</p>
+          </div>
+          <div class="ds-card">
+            <span class="pill-lime">04 · IMPACTO</span>
+            <h3 class="ds-card__title">Acompanhamento real</h3>
+            <p class="ds-card__body">QA visual em produção, leitura pós-lançamento de conversão, retenção, NPS e evolução contínua baseada em métricas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPETÊNCIAS & EVIDÊNCIAS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Competências & Evidências ]</span>
+          <h2 class="section-title">Resultados concretos em diferentes contextos.</h2>
+        </div>
+        <div class="grid-3" data-stagger>
+          <div class="ds-card ds-card--dark">
+            <span class="metric-val">R$ 6,0M</span>
+            <h3 class="ds-card__title">Consórcios Sicredi</h3>
+            <p class="ds-card__body">Meta de R$ 4M superada em 50% nos primeiros 6 meses do MVP 100% digital, com +30 pp de conversão.</p>
+          </div>
+          <div class="ds-card ds-card--subtle">
+            <span class="metric-val">+40 mil</span>
+            <h3 class="ds-card__title">Dimensionador Komeco</h3>
+            <p class="ds-card__body">Simulações em 6 meses após o redesign completo (eram ~14 mil em toda a vida anterior do simulador).</p>
+          </div>
+          <div class="ds-card ds-card--subtle">
+            <span class="metric-val">186</span>
+            <h3 class="ds-card__title">Portal Finottato</h3>
+            <p class="ds-card__body">Interfaces responsivas em 62 páginas conectadas por um Design System com 44 variáveis documentadas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEXT STEP BAND -->
+    <section class="next-case-band">
+      <div class="container" data-reveal>
+        <div class="next-case-card">
+          <div class="next-case-card__info">
+            <span class="next-case-card__eyebrow">[ PRÓXIMO PASSO ]</span>
+            <h2 class="next-case-card__title">Procurando um Product Designer Sênior para o seu time ou projeto?</h2>
+          </div>
+          <a class="btn btn--lime" href="mailto:glaydsonluiz@icloud.com">
+            Enviar e-mail para Glaydson
+            <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="site-footer__copy">©2026 Glaydson de Castro · Brasil</span>
+      <div class="site-footer__links">
+        <a href="mailto:glaydsonluiz@icloud.com">glaydsonluiz@icloud.com</a>
+        <a href="https://www.linkedin.com/in/imglaydson" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="https://www.behance.net/glaydson" target="_blank" rel="noreferrer">Behance ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

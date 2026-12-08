@@ -1,0 +1,56 @@
+/* ============================================================
+   Tokens — Redesign v2 (imcastro.space · Gallery Minimal System)
+   Strict 8pt grid + Figma Variables parity
+   ============================================================ */
+:root {
+  /* Colors */
+  --color-bg-canvas: #ffffff;
+  --color-bg-subtle: #f7f7f5;
+  --color-bg-dark: #111111;
+  --color-bg-dark-elev: #1a1a1a;
+  --color-ink-primary: #000000;
+  --color-ink-muted: #6e6e6e;
+  --color-ink-inverse: #ffffff;
+  --color-ink-inverse-muted: #a3a3a3;
+  --color-border-hair: #e5e5e5;
+  --color-border-dark: rgba(255, 255, 255, 0.12);
+  --color-accent-lime: #c8ff00;
+  --color-accent-lime-hover: #d7ff40;
+
+  /* Radii */
+  --radius-hero-photo: 6px;
+  --radius-inner: 10px;
+  --radius-card: 14px;
+  --radius-pill: 999px;
+
+  /* Spacing (8pt scale) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Typography */
+  --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout */
+  --max-width: 1440px;
+  --gutter-desktop: 40px;
+  --gutter-tablet: 32px;
+  --gutter-mobile: 20px;
+  --header-h-desktop: 72px;
+  --header-h-mobile: 64px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}

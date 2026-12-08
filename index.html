@@ -1,83 +1,280 @@
 <!doctype html>
-<html lang="pt-BR" data-lang="pt">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Portfólio de Glaydson de Castro: Product Design, Design Systems, Direção de Arte e Visual Design." />
-    <meta name="theme-color" content="#111111" />
-    <title>Glaydson de Castro | Product Designer & Art Director</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=2026-11-13-case-colors" />
-  </head>
-  <body>
-    <a class="skip-link" href="#content" data-ui="skip">Ir para o conteúdo</a>
-    <header class="site-header" id="site-header" data-tone="dark">
-      <a class="identity" href="#home" aria-label="Glaydson de Castro, início">
-        <span class="wordmark" aria-hidden="true"><span class="wordmark-main">castro</span><span class="wordmark-sub">.design</span></span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span class="sr-only">Menu</span></button>
-      <nav class="nav" id="primary-navigation" aria-label="Navegação principal">
-        <a href="#work" data-ui="navWork">Trabalhos</a>
-        <a href="#visual" data-ui="navVisual">Visual</a>
-        <a href="#experience" data-ui="navAbout">Trajetória</a>
-        <a href="#contact" data-ui="navContact">Contato</a>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Glaydson de Castro — Product Designer Sênior, UX/UI, Design Systems e direção de arte." />
+  <title>Glaydson de Castro — Product Designer Sênior</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="./index.html" data-transition-label="Início">©GlaydsonCastro</a>
+      <nav class="site-header__nav" aria-label="Navegação principal">
+        <a class="nav-link" href="./trabalhos.html" data-transition-label="Trabalhos">UX/UI <span class="count">(6)</span></a>
+        <a class="nav-link" href="#visual">Visual Design <span class="count">(10)</span></a>
+        <a class="nav-link" href="./sobre.html" data-transition-label="Mais sobre mim">Mais sobre mim</a>
       </nav>
-      <button class="language-toggle" type="button" aria-label="Change language">PT / EN</button>
-    </header>
-    <main id="content" tabindex="-1">
-      <div id="home-view">
-        <section class="hero hero-editorial" id="home" data-tone="dark" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <p class="hero-kicker" data-ui="heroKicker">Product Designer + Diretor de Arte</p>
-            <h1 id="hero-title" class="hero-title" data-ui="heroTitle">Eu sou o <span>Castro.</span></h1>
-            <p class="hero-lead" data-ui="heroLead">Designer com mais de 15 anos de experiência em produto digital, UX/UI e direção de arte.</p>
-            <div class="hero-actions">
-              <a class="hero-primary" href="#work" data-ui="heroLink">Ver meus trabalhos</a>
-            </div>
-          </div>
-          <figure class="hero-portrait">
-            <img src="./assets/glaydson-hero.jpg" alt="Retrato de Glaydson de Castro" width="2400" height="1371" fetchpriority="high" decoding="async" />
-          </figure>
-        </section>
-        <section class="proof-strip" aria-label="Resultados em destaque" data-tone="dark">
-          <a href="#case/sicredi"><strong>R$ 6 mi</strong><span data-ui="proofSicredi">em vendas nos primeiros 6 meses do MVP de Consórcios Sicredi</span></a>
-          <a href="#case/finottato"><strong>186</strong><span data-ui="proofFinottato">interfaces responsivas reunidas em um design system</span></a>
-          <div><strong>15+</strong><span data-ui="proofYears">anos em produto digital, direção de arte e design visual</span></div>
-        </section>
-        <section class="work section" id="work" data-tone="light" aria-labelledby="work-title">
-          <header class="section-heading">
-            <h2 id="work-title" data-ui="workTitle">Trabalhos que unem estratégia e execução.</h2>
-            <p data-ui="workIntro">Atuo em produto digital, sistemas de design e direção de arte. Cada projeto apresenta o contexto, as principais decisões e os resultados alcançados.</p>
-          </header>
-          <ul class="work-areas" aria-label="Áreas de atuação"><li data-ui="workArea1">Produto digital e UX/UI</li><li data-ui="workArea2">Design systems</li><li data-ui="workArea3">Identidade e direção de arte</li></ul>
-          <div class="filter-row"><div class="filters" role="group" aria-label="Filtrar projetos"></div><p class="filter-status" aria-live="polite"></p></div>
-          <div class="project-list" id="project-list"></div>
-        </section>
-        <section class="visual section" id="visual" data-tone="dark" aria-labelledby="visual-title">
-          <header class="section-heading inverse">
-            <h2 id="visual-title" data-ui="visualTitle">Expressão visual também é estratégia.</h2>
-            <p data-ui="visualIntro">Direção de arte, identidade, campanhas e design editorial compõem a mesma prática: criar forma com intenção e consistência.</p>
-          </header>
-          <div class="visual-grid" id="visual-grid"></div>
-        </section>
-        <section class="experience section" id="experience" data-tone="dark" aria-labelledby="experience-title">
-          <header class="section-heading">
-            <h2 id="experience-title" data-ui="experienceTitle">Uma trajetória integrada, não uma coleção de cargos.</h2>
-            <p data-ui="experienceIntro">Experiência em serviços financeiros, produtos digitais, sistemas de design e comunicação visual, com atuação entre estratégia, execução e qualidade de implementação.</p>
-          </header>
-          <div class="experience-layout"><p class="experience-statement" data-ui="experienceBody">A base em direção de arte acrescenta precisão visual ao trabalho de produto. A experiência em UX acrescenta contexto, método e mensuração ao trabalho visual.</p><ol class="timeline" id="timeline"></ol></div>
-        </section>
-        <section class="contact section" id="contact" data-tone="dark" aria-labelledby="contact-title">
-          <h2 id="contact-title" data-ui="contactTitle">Vamos criar algo relevante?</h2>
-          <p data-ui="contactBody">Disponível para conversas sobre Product Design, Design Systems, direção de arte e visual design.</p>
-          <a class="contact-link" href="mailto:glaydsonluiz@icloud.com" data-ui="contactLink">Iniciar uma conversa <span aria-hidden="true">↗</span></a>
-          <div class="contact-meta"><span>Brasil</span><a href="https://www.linkedin.com/in/imglaydson" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://www.behance.net/glaydson" target="_blank" rel="noreferrer">Behance ↗</a></div>
-        </section>
+      <div class="site-header__actions">
+        <span class="lang-switch"><strong>PT</strong> / EN</span>
+        <a class="header-cta" href="mailto:glaydsonluiz@icloud.com">Enviar e-mail ↗</a>
       </div>
-      <article class="case-view" id="case-view" hidden aria-live="polite"></article>
-    </main>
-  <script src="./app.js?v=2026-11-13-case-colors"></script>
-  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6434e944aee388e',t:'MTc5NjMwODYyMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6434e944aee388e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+      <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="drawer-menu">Menu</button>
+    </div>
+  </header>
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress__bar"></div></div>
+
+  <aside class="drawer-menu" id="drawer-menu" aria-label="Menu mobile">
+    <div class="drawer-menu__top">
+      <span class="site-header__brand">©GlaydsonCastro</span>
+      <button class="menu-btn" style="display:inline-flex" type="button" data-menu-close>Fechar</button>
+    </div>
+    <nav class="drawer-menu__links">
+      <span class="eyebrow" style="margin-bottom:8px">[ Navegação ]</span>
+      <a href="./index.html" data-transition-label="Início">Início</a>
+      <a href="./trabalhos.html" data-transition-label="Trabalhos">UX/UI <span class="count">(6)</span></a>
+      <a href="#visual">Visual Design <span class="count">(10)</span></a>
+      <a href="./sobre.html" data-transition-label="Mais sobre mim">Mais sobre mim</a>
+    </nav>
+    <div class="drawer-menu__bottom">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <span class="pill-status">[ Disponível ]</span>
+        <span class="lang-switch"><strong>PT</strong> / EN</span>
+      </div>
+      <a class="btn btn--lime" href="mailto:glaydsonluiz@icloud.com">
+        Enviar e-mail para Glaydson
+        <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <p class="eyebrow">glaydsonluiz@icloud.com · <a href="https://www.linkedin.com/in/imglaydson" target="_blank" rel="noreferrer">LinkedIn ↗</a> · <a href="https://www.behance.net/glaydson" target="_blank" rel="noreferrer">Behance ↗</a></p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- HERO -->
+    <section class="home-hero">
+      <div class="container">
+        <div class="wordmark-row hero-enter">
+          <span class="wordmark-text">CAS</span>
+          <figure class="wordmark-photo">
+            <img src="./assets/castro-portrait.jpg" alt="Retrato de Glaydson de Castro" fetchpriority="high" />
+          </figure>
+          <span class="wordmark-text">TRO</span>
+        </div>
+        <h1 class="home-hero__role hero-enter-2">
+          Product Designer Sênior<br />UX/UI, Design Systems e direção de arte
+        </h1>
+        <div class="home-hero__pos hero-enter-3">
+          <span class="eyebrow">[ Posicionamento ]</span>
+          <p class="home-hero__statement">
+            Transformo fluxos complexos em produtos digitais fáceis de usar e prontos para crescer. Acompanho do discovery até o código em produção.
+          </p>
+          <a class="arrow-link" href="./sobre.html" data-transition-label="Mais sobre mim">→ Mais sobre mim</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRABALHOS SELECIONADOS -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header section-header--split" data-reveal>
+          <h2 class="section-title">Estudos de caso de Product Design</h2>
+          <a class="arrow-link" href="./trabalhos.html" data-transition-label="Trabalhos (16)">→ Ver todos os projetos (16)</a>
+        </div>
+
+        <div class="cases-grid" data-stagger>
+          <a class="case-card" href="./cases/sicredi.html" data-transition-label="Consórcios Sicredi">
+            <div class="case-card__media">
+              <img src="./assets/sicredi/sicredi-hero.jpg" alt="Consórcios Sicredi" loading="lazy" />
+            </div>
+            <div class="case-card__meta">
+              <span class="case-card__title">Consórcios Sicredi <span class="arrow">→</span></span>
+              <span class="eyebrow">[ Product Design ]</span>
+            </div>
+          </a>
+
+          <a class="case-card" href="./cases/finottato.html" data-transition-label="Portal Finottato">
+            <div class="case-card__media">
+              <img src="./assets/finottato/finottato-home.jpg" alt="Portal Finottato" loading="lazy" />
+            </div>
+            <div class="case-card__meta">
+              <span class="case-card__title">Portal Finottato <span class="arrow">→</span></span>
+              <span class="eyebrow">[ Design System ]</span>
+            </div>
+          </a>
+
+          <a class="case-card" href="./cases/agrovia.html" data-transition-label="Agrovia Smart Farming">
+            <div class="case-card__media">
+              <img src="./assets/agrovia/agrovia-thumbnail.jpg" alt="Agrovia Smart Farming" loading="lazy" />
+            </div>
+            <div class="case-card__meta">
+              <span class="case-card__title">Agrovia Smart Farming <span class="arrow">→</span></span>
+              <span class="eyebrow">[ Portal · Agritech ]</span>
+            </div>
+          </a>
+
+          <a class="case-card" href="./cases/buildex.html" data-transition-label="Buildex CRM">
+            <div class="case-card__media">
+              <img src="./assets/buildex/buildex-thumbnail.jpg" alt="Buildex CRM" loading="lazy" />
+            </div>
+            <div class="case-card__meta">
+              <span class="case-card__title">Buildex CRM <span class="arrow">→</span></span>
+              <span class="eyebrow">[ Product Design · CRM ]</span>
+            </div>
+          </a>
+
+          <a class="case-card" href="./cases/komeco.html" data-transition-label="Dimensionador Komeco">
+            <div class="case-card__media">
+              <img src="./assets/komeco/komeco-cover.png" alt="Dimensionador Komeco" loading="lazy" />
+            </div>
+            <div class="case-card__meta">
+              <span class="case-card__title">Dimensionador Komeco <span class="arrow">→</span></span>
+              <span class="eyebrow">[ UX/UI · Redesign ]</span>
+            </div>
+          </a>
+
+          <a class="case-card" href="./cases/out.html" data-transition-label="Out App iOS + Web">
+            <div class="case-card__media">
+              <img src="./assets/thumbnails/out.png" alt="Out App" loading="lazy" />
+            </div>
+            <div class="case-card__meta">
+              <span class="case-card__title">Out <span class="arrow">→</span></span>
+              <span class="eyebrow">[ UX/UI · App iOS + Web ]</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPRESSÃO VISUAL -->
+    <section class="section section--subtle" id="visual">
+      <div class="container">
+        <div class="section-header section-header--split" data-reveal>
+          <div>
+            <span class="eyebrow">[ Design Gráfico · Direção de Arte & Branding ]</span>
+            <h2 class="section-title" style="margin-top:8px">Marcas, campanhas e editorial.</h2>
+          </div>
+          <a class="arrow-link" href="https://www.behance.net/glaydson" target="_blank" rel="noreferrer">→ Ver projetos no Behance (10)</a>
+        </div>
+
+        <div class="visual-grid" data-stagger>
+          <a class="visual-card" href="https://www.behance.net/glaydson" target="_blank" rel="noreferrer">
+            <div class="visual-card__media"><img src="./assets/thumbnails/divina-morena.png" alt="Divina Morena" loading="lazy" /></div>
+            <div class="visual-card__top"><span class="visual-card__title">Divina Morena</span><span class="visual-card__ext">Behance ↗</span></div>
+            <p class="visual-card__desc">Identidade visual de moda com símbolo, paleta de cores e aplicações.</p>
+          </a>
+          <a class="visual-card" href="https://www.behance.net/gallery/115795989/Campanha-F-na-Diversidade" target="_blank" rel="noreferrer">
+            <div class="visual-card__media"><img src="./assets/thumbnails/fe-na-diversidade.png" alt="Fé na Diversidade" loading="lazy" /></div>
+            <div class="visual-card__top"><span class="visual-card__title">Fé na Diversidade</span><span class="visual-card__ext">Behance ↗</span></div>
+            <p class="visual-card__desc">Key visual e direção de arte para uma campanha sobre fé e inclusão.</p>
+          </a>
+          <a class="visual-card" href="https://www.behance.net/gallery/97401217/405-Restaurante-Bar-Menu" target="_blank" rel="noreferrer">
+            <div class="visual-card__media"><img src="./assets/thumbnails/405.png" alt="405 Restaurante & Bar" loading="lazy" /></div>
+            <div class="visual-card__top"><span class="visual-card__title">405 Restaurante & Bar</span><span class="visual-card__ext">Behance ↗</span></div>
+            <p class="visual-card__desc">Cardápio editorial fácil de ler, com o clima leve do bar.</p>
+          </a>
+          <a class="visual-card" href="https://www.behance.net/gallery/97110641/LogoId-Visual-humbold" target="_blank" rel="noreferrer">
+            <div class="visual-card__media"><img src="./assets/thumbnails/humbold.png" alt="Humbold" loading="lazy" /></div>
+            <div class="visual-card__top"><span class="visual-card__title">Humbold</span><span class="visual-card__ext">Behance ↗</span></div>
+            <p class="visual-card__desc">Marca musical em preto e branco, pensada para alto contraste.</p>
+          </a>
+          <a class="visual-card" href="https://www.behance.net/gallery/83346083/Cover-Design-Ignite-Music" target="_blank" rel="noreferrer">
+            <div class="visual-card__media"><img src="./assets/thumbnails/ignite.png" alt="Ignite Music" loading="lazy" /></div>
+            <div class="visual-card__top"><span class="visual-card__title">Ignite Music</span><span class="visual-card__ext">Behance ↗</span></div>
+            <p class="visual-card__desc">Arte de capa feita para ser reconhecida de cara no streaming.</p>
+          </a>
+          <a class="visual-card" href="https://www.behance.net/gallery/73399541/Capital-Caf-Brasilia" target="_blank" rel="noreferrer">
+            <div class="visual-card__media"><img src="./assets/thumbnails/capital-cafe.png" alt="Capital Café" loading="lazy" /></div>
+            <div class="visual-card__top"><span class="visual-card__title">Capital Café</span><span class="visual-card__ext">Behance ↗</span></div>
+            <p class="visual-card__desc">Identidade visual para uma cafeteria de cafés especiais em Brasília.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="editorial-split" data-reveal>
+          <div>
+            <span class="eyebrow">[ Trajetória · 2012–2025 ]</span>
+            <h2 class="section-title" style="margin-top:8px">Da direção de arte ao Design de Produtos.</h2>
+          </div>
+          <p class="section-subtitle" style="align-self:end">
+            Anos de direção de arte me deram olho para tipografia, contraste e acabamento. Com UX/UI, aprendi a apoiar cada decisão em pesquisa, Design System e métricas de produto.
+          </p>
+        </div>
+
+        <div class="data-table" data-stagger>
+          <div class="data-table__row data-table__row--head">
+            <span class="eyebrow">[ Empresa ]</span>
+            <span class="eyebrow">[ Atuação ]</span>
+            <span class="eyebrow" style="text-align:right">[ Período ]</span>
+          </div>
+          <div class="data-table__row">
+            <span class="data-table__company">Sicredi <span class="pill-lime">MAIS RECENTE</span></span>
+            <span class="data-table__role">Senior Product Designer</span>
+            <span class="data-table__period">2022–2025</span>
+          </div>
+          <div class="data-table__row">
+            <span class="data-table__company">MovilePay</span>
+            <span class="data-table__role">Product Designer · Design System</span>
+            <span class="data-table__period">2021–2022</span>
+          </div>
+          <div class="data-table__row">
+            <span class="data-table__company">N2B / Smart Fit Nutri</span>
+            <span class="data-table__role">UX/UI Designer · Design System</span>
+            <span class="data-table__period">2020–2021</span>
+          </div>
+          <div class="data-table__row">
+            <span class="data-table__company">Company Hero</span>
+            <span class="data-table__role">Visual Designer</span>
+            <span class="data-table__period">2020</span>
+          </div>
+          <div class="data-table__row">
+            <span class="data-table__company">Selva Agência</span>
+            <span class="data-table__role">Senior Art Director</span>
+            <span class="data-table__period">2016–2019</span>
+          </div>
+          <div class="data-table__row">
+            <span class="data-table__company">GastronomyLab / Starto</span>
+            <span class="data-table__role">Art Direction · Graphic Design</span>
+            <span class="data-table__period">2012–2015</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section--subtle" id="contact">
+      <div class="container contact-band" data-reveal>
+        <span class="pill-status">[ Disponível para novos projetos ]</span>
+        <h2 class="contact-band__title">Vamos conversar sobre o seu produto?</h2>
+        <p class="contact-band__sub">Estou aberto a vagas e projetos de Product Design, UX/UI e Design Systems. Me manda uma mensagem.</p>
+        <a class="btn btn--lime" href="mailto:glaydsonluiz@icloud.com">
+          Enviar e-mail para Glaydson
+          <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="site-footer__copy">©2026 Glaydson de Castro · Brasil</span>
+      <div class="site-footer__links">
+        <a href="mailto:glaydsonluiz@icloud.com">glaydsonluiz@icloud.com</a>
+        <a href="https://www.linkedin.com/in/imglaydson" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="https://www.behance.net/glaydson" target="_blank" rel="noreferrer">Behance ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
 </html>

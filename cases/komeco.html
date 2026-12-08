@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Case Dimensionador Komeco — Redesign do simulador web que saltou de ~14 mil para +40 mil simulações em 6 meses." />
+  <title>Dimensionador Komeco — Glaydson de Castro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="../trabalhos.html" data-transition-label="Trabalhos">← Voltar aos trabalhos</a>
+      <nav class="site-header__nav">
+        <a class="nav-link" href="../trabalhos.html" data-transition-label="Trabalhos">UX/UI <span class="count">(6)</span></a>
+        <a class="nav-link" href="../index.html#visual" data-transition-label="Visual Design">Visual Design <span class="count">(10)</span></a>
+        <a class="nav-link" href="../sobre.html" data-transition-label="Mais sobre mim">Mais sobre mim</a>
+      </nav>
+      <div class="site-header__actions">
+        <span class="lang-switch"><strong>PT</strong> / EN</span>
+        <a class="header-cta" href="mailto:glaydsonluiz@icloud.com">Enviar e-mail ↗</a>
+      </div>
+      <button class="menu-btn" type="button" data-menu-open aria-expanded="false">Menu</button>
+    </div>
+  </header>
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress__bar"></div></div>
+
+  <aside class="drawer-menu" id="drawer-menu">
+    <div class="drawer-menu__top">
+      <span class="site-header__brand">©GlaydsonCastro</span>
+      <button class="menu-btn" style="display:inline-flex" type="button" data-menu-close>Fechar</button>
+    </div>
+    <nav class="drawer-menu__links">
+      <a href="../index.html" data-transition-label="Início">Início</a>
+      <a href="../trabalhos.html" data-transition-label="Trabalhos">UX/UI <span class="count">(6)</span></a>
+      <a href="../sobre.html" data-transition-label="Mais sobre mim">Mais sobre mim</a>
+    </nav>
+    <div class="drawer-menu__bottom">
+      <a class="btn btn--lime" href="mailto:glaydsonluiz@icloud.com">Enviar e-mail para Glaydson</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <div class="case-hero__tags hero-enter">
+          <span class="eyebrow">[ UX/UI · Redesign · B2B e B2C ]</span>
+          <span class="pill-lime">DIMENSIONADOR WEB · +40 MIL SIMULAÇÕES EM 6 MESES</span>
+        </div>
+        <h1 class="case-hero__title hero-enter-2">Dimensionador Komeco</h1>
+        <p class="case-hero__lead hero-enter-3">
+          Redesign do dimensionador web da Komeco, o simulador que indica o equipamento certo para cada piscina: aquecimento, filtro de areia, gerador de cloro e desumidificador. Transformei uma página de ícones sem contexto num painel guiado e responsivo, usado por clientes, representantes e vendedores.
+        </p>
+        <div class="case-meta-grid hero-enter-3">
+          <div class="case-meta-item"><span class="eyebrow">[ Cliente ]</span><span class="case-meta-item__val">Komeco · KOM Group</span></div>
+          <div class="case-meta-item"><span class="eyebrow">[ Papel ]</span><span class="case-meta-item__val">Product Designer · UX/UI · Direção visual</span></div>
+          <div class="case-meta-item"><span class="eyebrow">[ Escopo ]</span><span class="case-meta-item__val">Auditoria UX · Redesign UI · Layout responsivo</span></div>
+          <div class="case-meta-item"><span class="eyebrow">[ Resultados ]</span><span class="case-meta-item__val">+40 mil simulações em 6 meses (eram ~14 mil)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-hero-visual">
+      <div class="container">
+        <div class="media-frame" data-reveal="image">
+          <img src="../assets/komeco/komeco-cover.png" alt="Dimensionador Komeco em uso" />
+        </div>
+        <p class="media-caption">Dimensionador Web Komeco — usado em loja, em visita comercial e pelo cliente final</p>
+      </div>
+    </section>
+
+    <!-- CONTEXTO & PROBLEMA -->
+    <section class="section">
+      <div class="container">
+        <div class="editorial-split" data-reveal>
+          <div>
+            <span class="eyebrow">[ Contexto & Problema ]</span>
+            <h2 class="section-title" style="margin-top:8px">O dimensionador existia, mas não ajudava ninguém a decidir.</h2>
+          </div>
+          <p class="section-subtitle">
+            A versão anterior entregava apenas quatro ícones soltos sobre um fundo genérico — sem explicar o que cada equipamento faz, sem hierarquia de marca e sem suporte responsivo para representantes em campo.
+          </p>
+        </div>
+
+        <div class="media-frame" style="margin-bottom:32px" data-reveal="image">
+          <img src="../assets/komeco/komeco-old.png" alt="Versão antiga do Dimensionador Komeco" loading="lazy" />
+        </div>
+
+        <div class="grid-4" data-stagger>
+          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Hierarquia</h3><p class="ds-card__body">Quatro ícones soltos sem explicação ou ponto de entrada claro.</p></div>
+          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Contexto</h3><p class="ds-card__body">Sem orientação sobre o que o usuário precisa informar para dimensionar.</p></div>
+          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Marca</h3><p class="ds-card__body">Desconectado da identidade visual e da autoridade técnica da Komeco.</p></div>
+          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Alcance</h3><p class="ds-card__body">Sem adaptação responsiva para tablets e celulares usados em vendas externas.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÚBLICOS -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Públicos ]</span>
+          <h2 class="section-title">Uma ferramenta, três jeitos de usar.</h2>
+        </div>
+        <div class="grid-3" data-stagger>
+          <div class="ds-card"><span class="pill-lime">B2C</span><h3 class="ds-card__title">Cliente final</h3><p class="ds-card__body">Precisa entender em linguagem simples qual equipamento resolve a sua piscina sem jargão técnico.</p></div>
+          <div class="ds-card"><span class="pill-lime">B2B · CAMPO</span><h3 class="ds-card__title">Representante</h3><p class="ds-card__body">Simula no celular ou tablet durante a visita ao cliente, com resposta rápida e confiável.</p></div>
+          <div class="ds-card"><span class="pill-lime">B2B · INTERNO</span><h3 class="ds-card__title">Vendedor interno</h3><p class="ds-card__body">Usa no desktop para especificar rapidamente e fechar orçamentos com precisão técnica.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTADOS & RESPONSIVO -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Resultados & Responsivo ]</span>
+          <h2 class="section-title">+40 mil simulações em 6 meses.</h2>
+          <p class="section-subtitle">Em toda a sua vida anterior, o simulador havia registrado cerca de 14 mil simulações. Nos primeiros 6 meses após o redesign, o volume quase triplicou.</p>
+        </div>
+
+        <div class="grid-4" style="margin-bottom:40px" data-stagger>
+          <div class="ds-card ds-card--dark"><span class="metric-val">+40 mil</span><h3 class="ds-card__title">Simulações em 6 meses</h3><p class="ds-card__body">Adoção acelerada por clientes, representantes e equipe comercial.</p></div>
+          <div class="ds-card ds-card--subtle"><span class="metric-val">14 mil</span><h3 class="ds-card__title">Histórico anterior</h3><p class="ds-card__body">Total acumulado durante toda a existência da versão antiga.</p></div>
+          <div class="ds-card ds-card--subtle"><span class="metric-val">~3×</span><h3 class="ds-card__title">Salto de uso</h3><p class="ds-card__body">Crescimento imediato na conclusão de simulações em todos os dispositivos.</p></div>
+          <div class="ds-card ds-card--subtle"><span class="metric-val">4</span><h3 class="ds-card__title">Soluções integradas</h3><p class="ds-card__body">Aquecimento, filtro de areia, gerador de cloro e desumidificador.</p></div>
+        </div>
+
+        <div class="grid-3" data-stagger>
+          <div>
+            <div class="media-frame"><img src="../assets/komeco/komeco-laptop.png" alt="Dimensionador Komeco — Desktop" loading="lazy" /></div>
+            <p class="media-caption">Desktop — painel completo para atendimento interno</p>
+          </div>
+          <div>
+            <div class="media-frame"><img src="../assets/komeco/komeco-tablet.png" alt="Dimensionador Komeco — Tablet" loading="lazy" /></div>
+            <p class="media-caption">Tablet — atendimento consultivo em showroom e visitas</p>
+          </div>
+          <div>
+            <div class="media-frame"><img src="../assets/komeco/komeco-phone.png" alt="Dimensionador Komeco — Mobile" loading="lazy" /></div>
+            <p class="media-caption">Mobile — simulação rápida na palma da mão</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="next-case-band">
+      <div class="container" data-reveal>
+        <div class="next-case-card">
+          <div class="next-case-card__info">
+            <span class="next-case-card__eyebrow">[ PRÓXIMO CASE ]</span>
+            <h2 class="next-case-card__title">Consórcios Sicredi: contratação 100% digital (R$ 6 mi em 6 meses)</h2>
+          </div>
+          <a class="btn btn--lime" href="./sicredi.html" data-transition-label="Consórcios Sicredi">
+            Ler próximo case
+            <svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="site-footer__copy">©2026 Glaydson de Castro · Brasil</span>
+      <div class="site-footer__links">
+        <a href="mailto:glaydsonluiz@icloud.com">glaydsonluiz@icloud.com</a>
+        <a href="https://www.linkedin.com/in/imglaydson" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="https://www.behance.net/glaydson" target="_blank" rel="noreferrer">Behance ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
