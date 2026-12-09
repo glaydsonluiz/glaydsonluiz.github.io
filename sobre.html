@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/sobre.css" />
   <link rel="stylesheet" href="./css/animations.css" />
 </head>
 <body>
@@ -38,6 +39,7 @@
     <nav class="drawer-menu__links">
       <a href="./index.html" data-transition-label="Início">Início</a>
       <a href="./trabalhos.html" data-transition-label="Trabalhos">UX/UI <span class="count">(6)</span></a>
+      <a href="./index.html#visual" data-transition-label="Visual Design">Visual Design <span class="count">(10)</span></a>
       <a href="./sobre.html" data-transition-label="Mais sobre mim">Mais sobre mim</a>
     </nav>
     <div class="drawer-menu__bottom">
@@ -46,103 +48,250 @@
   </aside>
 
   <main>
-    <!-- HERO -->
-    <section class="section">
-      <div class="container editorial-split" style="align-items:center;margin-bottom:0">
-        <div class="hero-enter" style="display:flex;flex-direction:column;gap:20px">
-          <span class="eyebrow">[ Mais sobre mim · 15+ anos de prática ]</span>
-          <h1 class="case-hero__title" style="margin-bottom:0">Produto digital com rigor de sistema e olho de direção de arte.</h1>
-          <p class="section-subtitle">
-            Sou Glaydson de Castro, Product Designer Sênior com trajetória entre serviços financeiros, B2B/B2C, Design Systems e direção de arte. Atuo conectando discovery, pesquisa, prototipação e entrega em código com times multidisciplinares.
+    <!-- 01 · HERO -->
+    <section class="sobre-hero">
+      <div class="container">
+        <div class="sobre-hero__layout">
+          <div class="sobre-hero__copy hero-enter">
+            <div class="sobre-hero__eyebrow-row">
+              <span class="eyebrow">[ MAIS SOBRE MIM · GLAYDSON DE CASTRO ]</span>
+              <span class="pill-lime">PRODUCT DESIGNER SÊNIOR · 14+ ANOS</span>
+            </div>
+            <h1 class="sobre-hero__title">
+              Product Designer Sênior que une estratégia de negócio, UX/UI e cuidado visual.
+            </h1>
+            <p class="sobre-hero__lead">
+              Oi, eu sou o Glaydson, mas pode me chamar de Castro. Trabalho com design há mais de 14 anos e hoje junto pesquisa com usuários, Product Design de ponta a ponta e Design Systems para simplificar jornadas digitais complexas.
+            </p>
+            <p class="sobre-hero__body">
+              Gosto de entender o problema antes de abrir o Figma. Meu foco é pegar regras densas, como as de serviços financeiros e produtos B2B e B2C, e transformar em interfaces diretas e fáceis de usar.
+            </p>
+            <div class="sobre-divider" aria-hidden="true"></div>
+            <div class="sobre-facts">
+              <div class="sobre-fact">
+                <span class="sobre-fact__label">[ Base &amp; Idiomas ]</span>
+                <span class="sobre-fact__val">Brasil · Remoto · Inglês fluente</span>
+              </div>
+              <div class="sobre-fact">
+                <span class="sobre-fact__label">[ Especialidades ]</span>
+                <span class="sobre-fact__val">Product Design · UX/UI · Systems</span>
+              </div>
+              <div class="sobre-fact">
+                <span class="sobre-fact__label">[ Mentoria ]</span>
+                <span class="sobre-fact__val">PretUX &amp; ADPList (1.000+ min)</span>
+              </div>
+              <div class="sobre-fact">
+                <span class="sobre-fact__label">[ Comunidade ]</span>
+                <span class="sobre-fact__val">Palestrante no TDC (SP, POA, FLN)</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="sobre-portrait hero-enter-2">
+            <div class="sobre-portrait__frame">
+              <img src="./assets/glaydson-hero.jpg" alt="Retrato — Glaydson de Castro" fetchpriority="high" />
+            </div>
+            <figcaption class="sobre-portrait__cap">GLAYDSON DE CASTRO · PRODUCT DESIGNER &amp; ART DIRECTOR</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · TRAJETÓRIA -->
+    <section class="sobre-band">
+      <div class="container sobre-band__stack">
+        <div class="sobre-divider" aria-hidden="true"></div>
+        <div class="sobre-head-split" data-reveal>
+          <div class="sobre-head-split__left">
+            <span class="eyebrow">[ Trajetória ]</span>
+            <h2 class="sobre-h2">Da direção de arte ao design de produto em escala.</h2>
+          </div>
+          <p class="sobre-head-split__right">
+            Quando migrei para UX/UI, levei comigo o olhar de diretor de arte. Tipografia, contraste e composição continuam no meu trabalho, agora apoiados em pesquisa e métricas.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
-            <a class="btn btn--lime" href="mailto:glaydsonluiz@icloud.com">
-              Enviar e-mail para Glaydson
-              <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <a class="btn btn--outline" href="./trabalhos.html" data-transition-label="Trabalhos">
-              Explorar estudos de caso
-              <svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-          </div>
         </div>
-        <div class="media-frame hero-enter-2" style="aspect-ratio:4/3">
-          <img src="./assets/glaydson-hero.jpg" alt="Glaydson de Castro" style="width:100%;height:100%;object-fit:cover" />
+        <div class="sobre-chapters" data-stagger>
+          <article class="sobre-chapter-card">
+            <span class="sobre-mono-xs">2012-2019 · BRASÍLIA</span>
+            <h3 class="sobre-card-title">Direção de arte como base visual</h3>
+            <p class="sobre-card-body">
+              Comecei no design gráfico e na direção de arte, passando por GastronomyLab, Starto e Selva Agência. Foi lá que aprendi identidade de marca, campanha e hierarquia visual, sempre com prazo apertado.
+            </p>
+          </article>
+          <article class="sobre-chapter-card">
+            <span class="sobre-mono-xs">2020-2022 · MOBILE &amp; SYSTEMS</span>
+            <h3 class="sobre-card-title">Transição para UX/UI e sistemas</h3>
+            <p class="sobre-card-body">
+              Conduzi jornadas e testes de usabilidade no app Smart Fit Nutri (N2B Brasil) e estruturei o novo Design System da MovilePay, que reduziu em 30% as inconsistências encontradas nas revisões de implementação.
+            </p>
+          </article>
+          <article class="sobre-chapter-card">
+            <span class="sobre-mono-xs">DESDE 2022 · PRODUTOS COMPLEXOS</span>
+            <h3 class="sobre-card-title">Serviços financeiros e plataformas</h3>
+            <p class="sobre-card-body">
+              No Sicredi, liderei o design da primeira contratação digital de consórcios (R$ 6 mi em 6 meses) e do seguro odontológico digital, entregue em 5 meses. Também desenhei o portal e o Design System da Finottato.
+            </p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- MÉTODO DE TRABALHO -->
-    <section class="section section--subtle">
-      <div class="container">
-        <div class="section-header" data-reveal>
+    <!-- 03 · MÉTODO DE TRABALHO -->
+    <section class="sobre-band">
+      <div class="container sobre-band__stack">
+        <div class="sobre-divider" aria-hidden="true"></div>
+        <div class="sobre-head-single" data-reveal>
           <span class="eyebrow">[ Método de Trabalho ]</span>
-          <h2 class="section-title">Do problema ambíguo até a interface em produção.</h2>
+          <h2 class="sobre-h2">Como conduzo um produto do discovery ao código em produção.</h2>
+          <p class="sobre-head-single__sub">
+            Prefiro processos enxutos que ajudem o time a decidir rápido, testar cedo com pessoas reais e medir o que mudou depois do lançamento.
+          </p>
         </div>
-        <div class="grid-4" data-stagger>
-          <div class="ds-card">
-            <span class="pill-lime">01 · DISCOVERY</span>
-            <h3 class="ds-card__title">Evidência antes da tela</h3>
-            <p class="ds-card__body">Entrevistas, dados de funil, benchmark e workshops de alinhamento com negócio, jurídico e tecnologia.</p>
-          </div>
-          <div class="ds-card">
-            <span class="pill-lime">02 · ARQUITETURA</span>
-            <h3 class="ds-card__title">Fluxos sem atrito</h3>
-            <p class="ds-card__body">Mapeamento ponta a ponta, regras de negócio traduzidas em linguagem simples e tagueamento de eventos desde o fluxo.</p>
-          </div>
-          <div class="ds-card">
-            <span class="pill-lime">03 · DESIGN SYSTEM</span>
-            <h3 class="ds-card__title">Escala e consistência</h3>
-            <p class="ds-card__body">Tokens semânticos, componentes responsivos em múltiplos de 8px e documentação viva para design e engenharia.</p>
-          </div>
-          <div class="ds-card">
-            <span class="pill-lime">04 · IMPACTO</span>
-            <h3 class="ds-card__title">Acompanhamento real</h3>
-            <p class="ds-card__body">QA visual em produção, leitura pós-lançamento de conversão, retenção, NPS e evolução contínua baseada em métricas.</p>
-          </div>
+        <div class="sobre-principles" data-stagger>
+          <article class="sobre-principle-card">
+            <h3 class="sobre-principle-card__title">Entendo o problema antes de abrir o Figma</h3>
+            <p class="sobre-card-body">
+              Cruzo entrevistas com usuários, leitura de funil no Google Analytics e conversas com Produto, Engenharia e Jurídico para separar sintoma de causa raiz antes de desenhar telas.
+            </p>
+          </article>
+          <article class="sobre-principle-card">
+            <h3 class="sobre-principle-card__title">Prototipo cedo para reduzir risco</h3>
+            <p class="sobre-card-body">
+              Monto protótipos navegáveis e testes de usabilidade que cobrem estados vazios, erros e regras de negócio. Assim as hipóteses são validadas antes do desenvolvimento.
+            </p>
+          </article>
+          <article class="sobre-principle-card">
+            <h3 class="sobre-principle-card__title">Organizo tokens e componentes</h3>
+            <p class="sobre-card-body">
+              Estruturo variáveis, padrões responsivos e documentação objetiva para Design e Engenharia. No Sicredi, a evolução do Design System deixou o trabalho de design 40% mais eficiente.
+            </p>
+          </article>
+          <article class="sobre-principle-card">
+            <h3 class="sobre-principle-card__title">Acompanho entrega e métricas reais</h3>
+            <p class="sobre-card-body">
+              Participo de refinamentos, reviso a implementação em homologação e acompanho conversão, tempo de tarefa e feedbacks no pós-lançamento para orientar evoluções.
+            </p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- COMPETÊNCIAS & EVIDÊNCIAS -->
-    <section class="section">
+    <!-- 04 · CONTRIBUIÇÃO PARA O TIME -->
+    <section class="sobre-band--compact">
       <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="eyebrow">[ Competências & Evidências ]</span>
-          <h2 class="section-title">Resultados concretos em diferentes contextos.</h2>
-        </div>
-        <div class="grid-3" data-stagger>
-          <div class="ds-card ds-card--dark">
-            <span class="metric-val">R$ 6,0M</span>
-            <h3 class="ds-card__title">Consórcios Sicredi</h3>
-            <p class="ds-card__body">Meta de R$ 4M superada em 50% nos primeiros 6 meses do MVP 100% digital, com +30 pp de conversão.</p>
+        <div class="sobre-dark-panel" data-reveal>
+          <div class="sobre-dark-panel__head">
+            <span class="sobre-eyebrow-lime">[ Contribuição para o Time ]</span>
+            <h2 class="sobre-dark-panel__title">O que eu levo para uma squad.</h2>
+            <p class="sobre-dark-panel__sub">
+              Trabalho junto de Produto e Engenharia para dar forma a temas ainda indefinidos, manter as telas consistentes e ajudar o time a amadurecer.
+            </p>
           </div>
-          <div class="ds-card ds-card--subtle">
-            <span class="metric-val">+40 mil</span>
-            <h3 class="ds-card__title">Dimensionador Komeco</h3>
-            <p class="ds-card__body">Simulações em 6 meses após o redesign completo (eram ~14 mil em toda a vida anterior do simulador).</p>
-          </div>
-          <div class="ds-card ds-card--subtle">
-            <span class="metric-val">186</span>
-            <h3 class="ds-card__title">Portal Finottato</h3>
-            <p class="ds-card__body">Interfaces responsivas em 62 páginas conectadas por um Design System com 44 variáveis documentadas.</p>
+          <div class="sobre-contrib-grid" data-stagger>
+            <article class="sobre-contrib-card">
+              <span class="sobre-contrib-card__eyebrow">JORNADAS REGULADAS &amp; B2B/B2C</span>
+              <h3 class="sobre-contrib-card__title">Clareza em fluxos densos</h3>
+              <p class="sobre-contrib-card__body">
+                Traduzo regras financeiras, contratuais e operacionais em passos diretos no aplicativo e na web, sem sacrificar conformidade nem conversão.
+              </p>
+            </article>
+            <article class="sobre-contrib-card">
+              <span class="sobre-contrib-card__eyebrow">ALINHAMENTO MULTIDISCIPLINAR</span>
+              <h3 class="sobre-contrib-card__title">Facilitação entre áreas</h3>
+              <p class="sobre-contrib-card__body">
+                Conduzo oficinas de cocriação e explico as escolhas de UX/UI em linguagem de negócio, com escopo técnico e critérios de aceite claros.
+              </p>
+            </article>
+            <article class="sobre-contrib-card">
+              <span class="sobre-contrib-card__eyebrow">CRAFT VISUAL + ESCALA</span>
+              <h3 class="sobre-contrib-card__title">Acabamento sem gargalo</h3>
+              <p class="sobre-contrib-card__body">
+                Junto o repertório de direção de arte com a governança do Design System. O produto fica com cara de bem feito e o time não perde velocidade.
+              </p>
+            </article>
+            <article class="sobre-contrib-card">
+              <span class="sobre-contrib-card__eyebrow">MENTORIA &amp; CULTURA</span>
+              <h3 class="sobre-contrib-card__title">Desenvolvimento de pessoas</h3>
+              <p class="sobre-contrib-card__body">
+                Ajudo outros designers a ganharem autonomia, algo que pratiquei nas squads do Sicredi e faço até hoje como mentor na PretUX e na ADPList.
+              </p>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- NEXT STEP BAND -->
-    <section class="next-case-band">
-      <div class="container" data-reveal>
-        <div class="next-case-card">
-          <div class="next-case-card__info">
-            <span class="next-case-card__eyebrow">[ PRÓXIMO PASSO ]</span>
-            <h2 class="next-case-card__title">Procurando um Product Designer Sênior para o seu time ou projeto?</h2>
+    <!-- 05 · COMPETÊNCIAS & EVIDÊNCIAS -->
+    <section class="sobre-band--compact">
+      <div class="container">
+        <div class="sobre-split-summary" data-stagger>
+          <div class="sobre-summary-card sobre-summary-card--subtle">
+            <span class="eyebrow">[ Competências &amp; Ferramentas ]</span>
+            <h2 class="sobre-summary-card__title">Frentes em que atuo no dia a dia.</h2>
+            <div class="sobre-chips">
+              <span class="sobre-chip">Product Design ponta a ponta</span>
+              <span class="sobre-chip">UX/UI Design</span>
+              <span class="sobre-chip">Design Systems &amp; Tokens</span>
+              <span class="sobre-chip">Discovery &amp; Pesquisa</span>
+              <span class="sobre-chip">Testes de Usabilidade</span>
+              <span class="sobre-chip">Mapeamento de Jornadas</span>
+              <span class="sobre-chip">Google Analytics &amp; Funil</span>
+              <span class="sobre-chip">Workshops &amp; Cocriação</span>
+              <span class="sobre-chip">Figma Avançado</span>
+              <span class="sobre-chip">Direção de Arte</span>
+            </div>
           </div>
-          <a class="btn btn--lime" href="mailto:glaydsonluiz@icloud.com">
-            Enviar e-mail para Glaydson
-            <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
+
+          <div class="sobre-summary-card">
+            <span class="eyebrow">[ Na Prática &amp; Além do Expediente ]</span>
+            <h2 class="sobre-summary-card__title">Estudos de caso e atuação comunitária.</h2>
+            <div class="sobre-proof-list">
+              <a class="sobre-proof-row" href="./cases/sicredi.html" data-transition-label="Consórcios Sicredi">
+                <div class="sobre-proof-row__label">
+                  <span class="sobre-proof-row__title">Ler case Consórcios Sicredi</span>
+                  <span class="sobre-proof-row__sub">R$ 6 mi em vendas · 58% de conversão · adesão em 3,8 min</span>
+                </div>
+                <span class="sobre-proof-row__arrow">→</span>
+              </a>
+              <a class="sobre-proof-row" href="./cases/finottato.html" data-transition-label="Portal Finottato">
+                <div class="sobre-proof-row__label">
+                  <span class="sobre-proof-row__title">Ler case Portal &amp; DS Finottato</span>
+                  <span class="sobre-proof-row__sub">44 variáveis · 62 páginas e 186 interfaces em 3 breakpoints</span>
+                </div>
+                <span class="sobre-proof-row__arrow">→</span>
+              </a>
+              <div class="sobre-proof-row">
+                <div class="sobre-proof-row__label">
+                  <span class="sobre-proof-row__title">Mentoria &amp; impacto social</span>
+                  <span class="sobre-proof-row__sub">PretUX e ADPList (desde 2022) · Comfort International (desde 2016)</span>
+                </div>
+                <span class="sobre-proof-row__arrow sobre-proof-row__arrow--muted">·</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · FOOTER CTA BAND -->
+    <section class="sobre-cta-band">
+      <div class="container" data-reveal>
+        <div class="sobre-cta-card">
+          <div class="sobre-cta-card__left">
+            <span class="sobre-eyebrow-lime">[ PRÓXIMO PASSO ]</span>
+            <h2 class="sobre-cta-card__title">Procurando um Product Designer Sênior para o seu time ou produto?</h2>
+            <p class="sobre-cta-card__meta">
+              <a href="mailto:glaydsonluiz@icloud.com">glaydsonluiz@icloud.com</a>
+              &nbsp;·&nbsp;
+              <a href="https://www.linkedin.com/in/imglaydson" target="_blank" rel="noreferrer">Conectar no LinkedIn ↗</a>
+              &nbsp;·&nbsp;
+              <a href="https://www.behance.net/glaydson" target="_blank" rel="noreferrer">Ver Behance ↗</a>
+            </p>
+          </div>
+          <div class="sobre-cta-card__actions">
+            <a class="btn btn--lime" href="mailto:glaydsonluiz@icloud.com">Enviar e-mail para Glaydson ↗</a>
+            <a class="sobre-cta-btn-dark" href="./trabalhos.html" data-transition-label="Trabalhos">Explorar estudos de caso →</a>
+          </div>
         </div>
       </div>
     </section>
@@ -159,6 +308,7 @@
     </div>
   </footer>
 
+  <script src="./js/i18n.js"></script>
   <script src="./js/main.js"></script>
 </body>
 </html>

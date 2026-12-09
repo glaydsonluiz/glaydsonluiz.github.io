@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/tokens.css" />
   <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/case-sicredi.css" />
   <link rel="stylesheet" href="../css/animations.css" />
 </head>
 <body>
@@ -46,166 +47,370 @@
   </aside>
 
   <main>
-    <section class="case-hero">
+    <!-- CASE HERO -->
+    <section class="sicredi-hero">
       <div class="container">
-        <div class="case-hero__tags hero-enter">
-          <span class="eyebrow">[ Product Design · Serviços Financeiros ]</span>
-          <span class="pill-lime">R$ 6 MI EM 6 MESES · +400% VALOR BRUTO</span>
+        <div class="sicredi-hero__top">
+          <div class="sicredi-hero__meta hero-enter">
+            <span class="sicredi-hero__eyebrow">[ AUTOCONTRATAÇÃO DIGITAL · SERVIÇOS FINANCEIROS ]</span>
+            <span class="sicredi-badge-lime">R$ 6 MI EM 6 MESES · +400%</span>
+            <span class="sicredi-badge-subtle">EDITORS' CHOICE · SET 2025</span>
+          </div>
+          <h1 class="sicredi-hero__title hero-enter-2">Consórcios Sicredi</h1>
+          <p class="sicredi-hero__lead hero-enter-3">
+            Como desenhei a primeira contratação de consórcio 100% digital do Sicredi. Uma jornada cheia de regras e documentos virou um fluxo de 3 passos que o associado conclui sozinho, no app ou no internet banking.
+          </p>
         </div>
-        <h1 class="case-hero__title hero-enter-2">Consórcios Sicredi</h1>
-        <p class="case-hero__lead hero-enter-3">
-          Primeiro produto de autocontratação 100% digital da administradora de consórcios do Sicredi. Estruturei a experiência ponta a ponta como MVP orientado a dados, conectando pesquisa, arquitetura de fluxo, interface e acompanhamento pós-lançamento.
-        </p>
-        <div class="case-meta-grid hero-enter-3">
-          <div class="case-meta-item"><span class="eyebrow">[ Cliente ]</span><span class="case-meta-item__val">Sicredi · Administradora de Consórcios</span></div>
-          <div class="case-meta-item"><span class="eyebrow">[ Papel ]</span><span class="case-meta-item__val">Senior Product Designer</span></div>
-          <div class="case-meta-item"><span class="eyebrow">[ Plataformas ]</span><span class="case-meta-item__val">App Mobile (iOS/Android) + Web</span></div>
-          <div class="case-meta-item"><span class="eyebrow">[ Período ]</span><span class="case-meta-item__val">2022–2025</span></div>
+        <div class="sicredi-specs hero-enter-3">
+          <div class="sicredi-spec">
+            <span class="sicredi-spec__label">[ Cliente ]</span>
+            <span class="sicredi-spec__val">Sicredi · Cooperativa de Crédito</span>
+          </div>
+          <div class="sicredi-spec">
+            <span class="sicredi-spec__label">[ Papel ]</span>
+            <span class="sicredi-spec__val">Senior Product Designer · Facilitador</span>
+          </div>
+          <div class="sicredi-spec">
+            <span class="sicredi-spec__label">[ Plataformas ]</span>
+            <span class="sicredi-spec__val">Digital Banking · App Sicredi · Webview</span>
+          </div>
+          <div class="sicredi-spec">
+            <span class="sicredi-spec__label">[ Período ]</span>
+            <span class="sicredi-spec__val">2022-2025 · MVP em 6 meses</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="case-hero-visual">
+    <!-- HERO VISUAL — OMNICHANNEL -->
+    <section class="sicredi-hero-visual">
       <div class="container">
-        <div class="media-frame" data-reveal="image">
-          <img src="../assets/sicredi/sicredi-hero.jpg" alt="Consórcios Sicredi Omnichannel — Web e App" />
+        <div class="sicredi-hero-visual__frame" data-reveal="image">
+          <img src="../assets/sicredi/sicredi-hero.jpg" alt="Consórcios Sicredi Omnichannel — Digital Banking e App Sicredi" />
         </div>
-        <p class="media-caption">Experiência omnichannel — simulação, adesão e acompanhamento de cota</p>
+        <div class="sicredi-hero-visual__caption">
+          <span>JORNADA OMNICHANNEL: DIGITAL BANKING, APP SICREDI (LEGADO E NATIVO) E WEBVIEW</span>
+          <span>UX WRITING · AUTOCONTRATAÇÃO</span>
+        </div>
       </div>
     </section>
 
     <!-- 01 PESQUISA & DESCOBERTA -->
-    <section class="section">
+    <section class="sicredi-research">
       <div class="container">
-        <div class="editorial-split" data-reveal>
-          <div>
-            <span class="eyebrow">[ 01 · Pesquisa & Descoberta ]</span>
-            <h2 class="section-title" style="margin-top:8px">“Contratar um consórcio deveria ser simples e sem letras miúdas.”</h2>
+        <div class="sicredi-research__header" data-reveal>
+          <div class="sicredi-research__left">
+            <span class="sicredi-section-label">[ Pesquisa &amp; Descoberta ]</span>
+            <h2 class="sicredi-research__quote">“Contratar um consórcio deveria ser simples e sem letras miúdas.”</h2>
           </div>
-          <div style="display:flex;flex-direction:column;gap:20px">
-            <div><strong>Entrevistas qualitativas</strong><p class="ds-card__body">12 associados ativos, 4 gerentes de agência e 2 pessoas do backoffice.</p></div>
-            <div><strong>Análise de dados</strong><p class="ds-card__body">6 meses de dados de funil. O maior abandono (45%) estava no envio de documentos.</p></div>
-            <div><strong>Benchmark de mercado</strong><p class="ds-card__body">Dados da ABAC e jornadas de Nubank, Inter e Consórcio Honda.</p></div>
-            <div><strong>Workshop de co-design</strong><p class="ds-card__body">Jurídico, operações, produto e tecnologia na mesma mesa.</p></div>
+          <div class="sicredi-methods">
+            <div class="sicredi-method-row">
+              <strong class="sicredi-method-row__title">Entrevistas qualitativas</strong>
+              <p class="sicredi-method-row__desc">12 associados ativos, 4 gerentes de agência e 2 pessoas do backoffice</p>
+            </div>
+            <div class="sicredi-method-row">
+              <strong class="sicredi-method-row__title">Análise de dados</strong>
+              <p class="sicredi-method-row__desc">6 meses de dados de funil. O maior abandono (45%) estava no envio de documentos</p>
+            </div>
+            <div class="sicredi-method-row">
+              <strong class="sicredi-method-row__title">Benchmark de mercado</strong>
+              <p class="sicredi-method-row__desc">Dados da ABAC e jornadas de Nubank, Inter e Consórcio Honda</p>
+            </div>
+            <div class="sicredi-method-row">
+              <strong class="sicredi-method-row__title">Workshop de co-design</strong>
+              <p class="sicredi-method-row__desc">Jurídico, operações, produto e tecnologia na mesma mesa</p>
+            </div>
           </div>
         </div>
 
-        <div class="insights-card" data-reveal>
-          <div class="insight-row insight-row--head">
-            <span class="eyebrow">[ Insight da Pesquisa ]</span>
-            <span class="eyebrow" style="text-align:center">[ Incidência ]</span>
-            <span class="eyebrow">[ Impacto no Funil ]</span>
+        <div class="sicredi-insights" data-reveal>
+          <div class="sicredi-insight-row sicredi-insight-row--head">
+            <span>[ Insight da Pesquisa ]</span>
+            <span>[ Incidência ]</span>
+            <span>[ Impacto no Funil ]</span>
           </div>
-          <div class="insight-row">
-            <span class="insight-row__text">Não conseguem acompanhar o status da cota</span>
-            <span class="insight-row__pct"><span class="pill-lime">72%</span></span>
-            <span class="insight-row__impact">Pouca confiança na jornada digital</span>
+          <div class="sicredi-insight-row">
+            <span class="sicredi-insight-row__text">Não conseguem acompanhar o status da cota</span>
+            <span class="sicredi-insight-row__pct"><span class="sicredi-pct-pill">72%</span></span>
+            <span class="sicredi-insight-row__impact">Pouca confiança na jornada digital</span>
           </div>
-          <div class="insight-row">
-            <span class="insight-row__text">Preferem notificação push a e-mail</span>
-            <span class="insight-row__pct"><span class="pill-lime">64%</span></span>
-            <span class="insight-row__impact">E-mail com só 18% de abertura</span>
+          <div class="sicredi-insight-row">
+            <span class="sicredi-insight-row__text">Preferem notificação push a e-mail</span>
+            <span class="sicredi-insight-row__pct"><span class="sicredi-pct-pill">64%</span></span>
+            <span class="sicredi-insight-row__impact">E-mail com só 18% de abertura</span>
           </div>
-          <div class="insight-row">
-            <span class="insight-row__text">Acham os termos financeiros confusos</span>
-            <span class="insight-row__pct"><span class="pill-lime">60%</span></span>
-            <span class="insight-row__impact">Abandono antes da adesão</span>
+          <div class="sicredi-insight-row">
+            <span class="sicredi-insight-row__text">Acham os termos financeiros confusos</span>
+            <span class="sicredi-insight-row__pct"><span class="sicredi-pct-pill">60%</span></span>
+            <span class="sicredi-insight-row__impact">Abandono antes da adesão</span>
           </div>
-          <div class="insight-row">
-            <span class="insight-row__text">Assinar no papel trava a contratação</span>
-            <span class="insight-row__pct"><span class="pill-lime">55%</span></span>
-            <span class="insight-row__impact">15% desistem nesta etapa</span>
+          <div class="sicredi-insight-row">
+            <span class="sicredi-insight-row__text">Assinar no papel trava a contratação</span>
+            <span class="sicredi-insight-row__pct"><span class="sicredi-pct-pill">55%</span></span>
+            <span class="sicredi-insight-row__impact">15% desistem nesta etapa</span>
           </div>
-          <div class="insight-row">
-            <span class="insight-row__text">Ignoram o boleto enviado por e-mail</span>
-            <span class="insight-row__pct"><span class="pill-lime">48%</span></span>
-            <span class="insight-row__impact">Atraso na primeira parcela</span>
+          <div class="sicredi-insight-row">
+            <span class="sicredi-insight-row__text">Ignoram o boleto enviado por e-mail</span>
+            <span class="sicredi-insight-row__pct"><span class="sicredi-pct-pill">48%</span></span>
+            <span class="sicredi-insight-row__impact">Atraso na primeira parcela</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- 02 PROCESSO & ARQUITETURA -->
-    <section class="section section--subtle">
+    <section class="sicredi-process">
       <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="eyebrow">[ 02 · Processo & Arquitetura ]</span>
-          <h2 class="section-title">Design Sprint, Flow Map e Tagueamento desde o dia 1.</h2>
+        <div class="sicredi-process__head" data-reveal>
+          <div class="sicredi-process__title-group">
+            <span class="sicredi-process__label">[ Processo de Design &amp; Facilitação ]</span>
+            <h2 class="sicredi-section-title">Design Sprint, Flow Map &amp; Tagueamento.</h2>
+          </div>
+          <span class="sicredi-process__meta">1 semana presencial · Jornada MVP · Backlog de produção</span>
         </div>
-        <div class="grid-2" data-stagger>
-          <div>
-            <div class="media-frame"><img src="../assets/sicredi/sicredi-sprint.jpg" alt="Design Sprint presencial + Canvas MVP" loading="lazy" /></div>
-            <p class="media-caption">Design Sprint presencial + Canvas MVP</p>
-          </div>
-          <div>
-            <div class="media-frame"><img src="../assets/sicredi/sicredi-flow.jpg" alt="Flow Map ponta a ponta + Tagueamento GA" loading="lazy" /></div>
-            <p class="media-caption">Flow Map ponta a ponta + Tagueamento GA</p>
-          </div>
+
+        <div class="sicredi-process__grid" data-stagger>
+          <article class="sicredi-artifact">
+            <div class="sicredi-artifact__media">
+              <img src="../assets/sicredi/sicredi-sprint.jpg" alt="Design Sprint presencial + Canvas MVP" loading="lazy" />
+            </div>
+            <span class="sicredi-artifact__eyebrow">DINÂMICAS DE COCRIAÇÃO NO FIGJAM</span>
+            <h3 class="sicredi-artifact__title">Design Sprint presencial + Canvas MVP</h3>
+            <p class="sicredi-artifact__desc">
+              Facilitei uma semana de sprint com Produto, Tecnologia, Arquitetura e Negócios. Saímos com objetivos alinhados, escopo do MVP fechado e backlog pronto.
+            </p>
+          </article>
+
+          <article class="sicredi-artifact">
+            <div class="sicredi-artifact__media">
+              <img src="../assets/sicredi/sicredi-flow.jpg" alt="Flow Map ponta a ponta + Tagueamento GA" loading="lazy" />
+            </div>
+            <span class="sicredi-artifact__eyebrow">ARQUITETURA DE FLUXOS E EVENTOS</span>
+            <h3 class="sicredi-artifact__title">Flow Map ponta a ponta + Tagueamento GA</h3>
+            <p class="sicredi-artifact__desc">
+              Mapeei as 10 etapas do funil, da subhome ao acompanhamento pós-contratação, e defini os eventos do Google Analytics de cada uma.
+            </p>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- 03 SOLUÇÃO & INTERFACE -->
-    <section class="section">
+    <section class="sicredi-solution">
       <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="eyebrow">[ 03 · Solução & Interface ]</span>
-          <h2 class="section-title">Simulação transparente e adesão em menos de 4 minutos.</h2>
-          <p class="section-subtitle">Fluxo progressivo com linguagem clara, assinatura digital nativa e acompanhamento em tempo real da cota via push.</p>
-        </div>
-        <div class="grid-2" data-stagger>
-          <div>
-            <div class="media-frame"><img src="../assets/sicredi/sicredi-app-hand.jpg" alt="App Simulação em Mãos" loading="lazy" /></div>
-            <p class="media-caption">Simulação de parcelas e taxas em linguagem direta</p>
+        <div class="sicredi-solution__intro" data-reveal>
+          <div class="sicredi-solution__left">
+            <span class="sicredi-section-label">[ Estratégia &amp; Interface do Produto ]</span>
+            <h2 class="sicredi-section-title">De 8 passos presenciais para 3 passos 100% digitais.</h2>
           </div>
-          <div>
-            <div class="media-frame"><img src="../assets/sicredi/sicredi-8-screens.jpg" alt="Protótipo Completo 8 Telas" loading="lazy" /></div>
-            <p class="media-caption">Jornada completa — 8 telas do MVP em produção</p>
+          <div class="sicredi-solution__right">
+            <div class="sicredi-pills">
+              <span class="sicredi-pillar-pill">Transparência total</span>
+              <span class="sicredi-pillar-pill">Assinatura digital</span>
+              <span class="sicredi-pillar-pill">Passo a passo</span>
+              <span class="sicredi-pillar-pill">Omnichannel</span>
+            </div>
+            <p class="sicredi-solution__desc">
+              O associado vê o checklist de documentos e o status de cada etapa, assina pelo app e recebe ali mesmo o boleto com QR Code. Uma régua de notificações lembra cada prazo: 94% pagam em dia e o reengajamento subiu 23%.
+            </p>
+            <div class="sicredi-stepper" aria-label="Etapas de status da contratação">
+              <span class="sicredi-step-pill sicredi-step-pill--active">aguardando assinatura</span>
+              <span class="sicredi-step-pill">assinado</span>
+              <span class="sicredi-step-pill">gerando boleto</span>
+              <span class="sicredi-step-pill">boleto pronto</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sicredi-showcase" data-stagger>
+          <div class="sicredi-showcase__frame">
+            <img src="../assets/sicredi/sicredi-app-hand.jpg" alt="App Simulação em Mãos — Consórcios Sicredi" loading="lazy" />
+          </div>
+          <div class="sicredi-showcase__frame">
+            <img src="../assets/sicredi/sicredi-8-screens.jpg" alt="Protótipo Completo 8 Telas — Consórcios Sicredi" loading="lazy" />
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 04 RESULTADOS & IMPACTO -->
-    <section class="section section--dark">
+    <!-- 04 RESULTADOS & IMPACTO + NEXT CASE -->
+    <section class="sicredi-results">
       <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="eyebrow">[ 04 · RESULTADOS · 6 MESES APÓS O LANÇAMENTO ]</span>
-          <h2 class="section-title">Meta de R$ 4M superada em 50%.</h2>
+        <div class="sicredi-results__header" data-reveal>
+          <div class="sicredi-results__title-group">
+            <span class="sicredi-results__eyebrow">[ RESULTADOS · 6 MESES APÓS O LANÇAMENTO ]</span>
+            <h2 class="sicredi-results__title">Meta de R$ 4M superada em 50%.</h2>
+          </div>
+          <div class="sicredi-kpis">
+            <div class="sicredi-kpi">
+              <span class="sicredi-kpi__val">R$ 6,0M</span>
+              <span class="sicredi-kpi__label">+400% valor bruto</span>
+            </div>
+            <div class="sicredi-kpi">
+              <span class="sicredi-kpi__val">58%</span>
+              <span class="sicredi-kpi__label">+30 pp conversão</span>
+            </div>
+            <div class="sicredi-kpi">
+              <span class="sicredi-kpi__val">3,8 min</span>
+              <span class="sicredi-kpi__label">-68% tempo adesão</span>
+            </div>
+          </div>
         </div>
-        <div class="grid-3" data-stagger>
-          <div class="ds-card ds-card--dark">
-            <span class="metric-val">R$ 6,0M</span>
-            <h3 class="ds-card__title">+400% valor bruto vendido</h3>
-            <p class="ds-card__body">De ~R$ 1,2M para R$ 6,0M em cartas vendidas nos primeiros 6 meses do MVP.</p>
-          </div>
-          <div class="ds-card ds-card--dark">
-            <span class="metric-val">58%</span>
-            <h3 class="ds-card__title">+30 pp conversão Lead → Adesão</h3>
-            <p class="ds-card__body">Abandono no onboarding caiu de 45% para 18% (-27 pp) com assinatura digital.</p>
-          </div>
-          <div class="ds-card ds-card--dark">
-            <span class="metric-val">3,8 min</span>
-            <h3 class="ds-card__title">-68% tempo de adesão</h3>
-            <p class="ds-card__body">Redução de 12 min para 3,8 min, com NPS subindo de 35 → 61 e -32% no call center.</p>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- NEXT CASE BAND -->
-    <section class="next-case-band">
-      <div class="container" data-reveal>
-        <div class="next-case-card">
-          <div class="next-case-card__info">
-            <span class="next-case-card__eyebrow">[ PRÓXIMO CASE ]</span>
-            <h2 class="next-case-card__title">Portal Finottato: Design System com 186 interfaces</h2>
+        <div class="sicredi-tables" data-stagger>
+          <!-- Conversão & Vendas -->
+          <div class="sicredi-table-card">
+            <h3 class="sicredi-table-card__title">Conversão &amp; Vendas</h3>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Cartas Vendidas</span>
+                <span class="sicredi-metric-row__range">~2,8 mil → 8,2 mil</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+193% ↑</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Valor Bruto Vendido</span>
+                <span class="sicredi-metric-row__range">~R$ 1,2M → R$ 6,0M</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+400% ↑</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Ticket Médio</span>
+                <span class="sicredi-metric-row__range">R$ 18,5 mil → R$ 21,2 mil</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+15% ↑</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Abandono Onboarding</span>
+                <span class="sicredi-metric-row__range">45% → 18%</span>
+              </div>
+              <span class="sicredi-metric-row__delta">-27 pp ↓</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Conversão Lead→Ad.</span>
+                <span class="sicredi-metric-row__range">28% → 58%</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+30 pp ↑</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Tempo de Adesão</span>
+                <span class="sicredi-metric-row__range">12 min → 3,8 min</span>
+              </div>
+              <span class="sicredi-metric-row__delta">-68% ↓</span>
+            </div>
           </div>
-          <a class="btn btn--lime" href="./finottato.html" data-transition-label="Portal Finottato">
+
+          <!-- Engajamento & Retenção -->
+          <div class="sicredi-table-card">
+            <h3 class="sicredi-table-card__title">Engajamento &amp; Retenção</h3>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">MAU (Monthly Active)</span>
+                <span class="sicredi-metric-row__range">8,2 mil → 22,4 mil</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+173% ↑</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">DAU (Daily Active)</span>
+                <span class="sicredi-metric-row__range">1,2 mil → 6,1 mil</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+408% ↑</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">NPS</span>
+                <span class="sicredi-metric-row__range">35 → 61</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+26 pts ↑</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">CSAT</span>
+                <span class="sicredi-metric-row__range">7,1/10 → 8,7/10</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+23% ↑</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Churn Mensal</span>
+                <span class="sicredi-metric-row__range">8,2% → 2,1%</span>
+              </div>
+              <span class="sicredi-metric-row__delta">-6,1 pp ↓</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Open Rate (Push)</span>
+                <span class="sicredi-metric-row__range">18% → 44%</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+144% ↑</span>
+            </div>
+          </div>
+
+          <!-- Operacional -->
+          <div class="sicredi-table-card">
+            <h3 class="sicredi-table-card__title">Operacional</h3>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Chamadas Call Center</span>
+                <span class="sicredi-metric-row__range">420 → 285 /mês</span>
+              </div>
+              <span class="sicredi-metric-row__delta">-32% ↓</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Tempo Médio Atend.</span>
+                <span class="sicredi-metric-row__range">8,5 → 4,2 min</span>
+              </div>
+              <span class="sicredi-metric-row__delta">-51% ↓</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Custo por Contato</span>
+                <span class="sicredi-metric-row__range">R$ 12,50 → R$ 8,30</span>
+              </div>
+              <span class="sicredi-metric-row__delta">-34% ↓</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Resolução 1º Contato</span>
+                <span class="sicredi-metric-row__range">62% → 81%</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+19 pp ↑</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Pagamento no Prazo</span>
+                <span class="sicredi-metric-row__range">Lembrete 3 dias antes</span>
+              </div>
+              <span class="sicredi-metric-row__delta">94% ✓</span>
+            </div>
+            <div class="sicredi-metric-row">
+              <div class="sicredi-metric-row__info">
+                <span class="sicredi-metric-row__name">Reengajamento</span>
+                <span class="sicredi-metric-row__range">Push de status da cota</span>
+              </div>
+              <span class="sicredi-metric-row__delta">+23% ↑</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- NEXT CASE BAND -->
+        <a class="sicredi-next-card" href="./finottato.html" data-transition-label="Portal Finottato" data-reveal>
+          <div class="sicredi-next-card__info">
+            <span class="sicredi-next-card__eyebrow">[ PRÓXIMO CASE ]</span>
+            <h2 class="sicredi-next-card__title">Portal Finottato: Design System com 186 interfaces</h2>
+          </div>
+          <span class="btn btn--lime">
             Ler próximo case
-            <svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </div>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
       </div>
     </section>
   </main>
@@ -221,6 +426,7 @@
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/main.js"></script>
 </body>
 </html>

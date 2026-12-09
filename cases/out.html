@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Case Out — App iOS + Extensão Web para descoberta de restaurantes com +25% em views e +5% em leads." />
-  <title>Out — UX/UI App iOS + Web — Glaydson de Castro</title>
+  <meta name="description" content="Case Out — App iOS + Web para descoberta de restaurantes com +25% em views na página de detalhes e +5% em leads." />
+  <title>Out · UX/UI — Glaydson de Castro</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/tokens.css" />
   <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/case-out.css" />
   <link rel="stylesheet" href="../css/animations.css" />
 </head>
 <body>
@@ -46,106 +47,394 @@
   </aside>
 
   <main>
-    <section class="case-hero">
+    <!-- 1. Hero -->
+    <section class="case-hero out-hero">
       <div class="container">
         <div class="case-hero__tags hero-enter">
-          <span class="eyebrow">[ UX/UI · Produto Digital · App iOS + Web ]</span>
-          <span class="pill-lime">+25% VIEWS EM RESTAURANTES · +5% LEADS</span>
+          <span class="eyebrow">[ UX/UI · PRODUTO DIGITAL · BRASÍLIA/DF ]</span>
+          <span class="pill-lime">APP IOS + WEB · +25% VIEWS</span>
         </div>
-        <h1 class="case-hero__title hero-enter-2">Out — UX/UI</h1>
+        <h1 class="case-hero__title hero-enter-2">Out · UX/UI</h1>
         <p class="case-hero__lead hero-enter-3">
-          Pesquisa de jornada, estratégia de valor, protótipo de alta fidelidade em iOS e extensão web para uma plataforma que conecta clientes a restaurantes através de descoberta contextual e cashback real no salão.
+          Ganhe dinheiro conhecendo restaurantes. No Out, o restaurante não paga por anúncio: ele paga quem aparece, com dinheiro na conta a cada visita, consumo ou indicação confirmada.
         </p>
         <div class="case-meta-grid hero-enter-3">
-          <div class="case-meta-item"><span class="eyebrow">[ Produto ]</span><span class="case-meta-item__val">Out · Descoberta Gastronômica</span></div>
-          <div class="case-meta-item"><span class="eyebrow">[ Papel ]</span><span class="case-meta-item__val">UX/UI Designer · Pesquisa · Protótipo</span></div>
-          <div class="case-meta-item"><span class="eyebrow">[ Plataformas ]</span><span class="case-meta-item__val">App iOS + Landing Page Web</span></div>
-          <div class="case-meta-item"><span class="eyebrow">[ Ano ]</span><span class="case-meta-item__val">2021</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="case-hero-visual">
-      <div class="container">
-        <div class="media-frame" data-reveal="image">
-          <img src="../assets/out/out-challenge.png" alt="Out Brand Cover" />
-        </div>
-        <p class="media-caption">Out — experiência de descoberta gastronômica entre clientes e restaurantes</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="eyebrow">[ Modelo de Valor ]</span>
-          <h2 class="section-title">No Out, o restaurante só paga quando o cliente visita.</h2>
-        </div>
-        <div class="grid-3" data-stagger>
-          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Check-in validado no salão</h3><p class="ds-card__body">Sem mídia paga desperdiçada — conversão comprovada na mesa do restaurante.</p></div>
-          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Cashback real em conta</h3><p class="ds-card__body">Benefício direto e transparente que incentiva retorno e recorrência.</p></div>
-          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Todos os restaurantes em um app</h3><p class="ds-card__body">Filtros contextuais por período, bairro, estacionamento, brinquedoteca e rolha free.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--subtle">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="eyebrow">[ Ecossistema & Jornada Futura ]</span>
-          <h2 class="section-title">Mapeamento de ponta a ponta entre cliente, salão e parceiro.</h2>
-        </div>
-        <div class="media-frame" data-reveal="image">
-          <img src="../assets/out/out-journey.png" alt="Mapa da Viagem do Estado Futuro" loading="lazy" />
-        </div>
-        <p class="media-caption">Mapa da Jornada do Estado Futuro — síntese do workshop de 2 dias</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="eyebrow">[ Protótipo App iOS ]</span>
-          <h2 class="section-title">Descoberta rápida, filtros na linguagem real e perfil completo do restaurante.</h2>
-        </div>
-        <div class="grid-4" data-stagger>
-          <div>
-            <div class="media-frame"><img src="../assets/out/out-prototype-restaurant.png" alt="Card Taypá Lago Sul" loading="lazy" /></div>
-            <p class="media-caption">Card Taypá · Lago Sul</p>
+          <div class="case-meta-item">
+            <span class="eyebrow">[ Produto ]</span>
+            <span class="case-meta-item__val">Out · App iOS &amp; Web</span>
           </div>
-          <div>
-            <div class="media-frame"><img src="../assets/out/out-prototype-discovery.png" alt="Home Brasília/DF" loading="lazy" /></div>
-            <p class="media-caption">Home · Brasília/DF</p>
+          <div class="case-meta-item">
+            <span class="eyebrow">[ Papel ]</span>
+            <span class="case-meta-item__val">UX/UI Designer · Pesquisa · Protótipo</span>
           </div>
-          <div>
-            <div class="media-frame"><img src="../assets/out/out-prototype-filters.png" alt="Período, Bairro & Diferenciais" loading="lazy" /></div>
-            <p class="media-caption">Período, Bairro & Diferenciais</p>
+          <div class="case-meta-item">
+            <span class="eyebrow">[ Processo ]</span>
+            <span class="case-meta-item__val">Imersão · Oficina · Síntese · Futuro · Conceito</span>
           </div>
-          <div>
-            <div class="media-frame"><img src="../assets/out/out-prototype-profile.png" alt="Perfil Completo Rubaiyat" loading="lazy" /></div>
-            <p class="media-caption">Perfil Completo · Rubaiyat</p>
+          <div class="case-meta-item">
+            <span class="eyebrow">[ Resultados ]</span>
+            <span class="case-meta-item__val">+25% views · +5% leads · 8/10 busca</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--subtle">
+    <!-- 2. Hero Visual -->
+    <section class="case-hero-visual out-hero-visual">
       <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="eyebrow">[ Extensão Web & Resultados ]</span>
-          <h2 class="section-title">A mesma proposta na web, com resultado medido.</h2>
+        <div class="out-cover-frame" data-reveal="image">
+          <img src="../assets/out/out-brand-cover.png" alt="Identidade e ambientação Out: pessoas descobrindo restaurantes fora da rotina do delivery" />
         </div>
-        <div class="grid-3" style="margin-bottom:32px" data-stagger>
-          <div class="ds-card ds-card--dark"><span class="metric-val">+25%</span><h3 class="ds-card__title">Visualizações da página</h3><p class="ds-card__body">Aumento nas visualizações da página de detalhes dos restaurantes.</p></div>
-          <div class="ds-card"><span class="metric-val">+5%</span><h3 class="ds-card__title">Crescimento em leads</h3><p class="ds-card__body">Mais restaurantes interessados em aderir ao modelo de visita validada.</p></div>
-          <div class="ds-card"><span class="metric-val">80%</span><h3 class="ds-card__title">Insight de pesquisa</h3><p class="ds-card__body">Dos usuários abrem apps de comida já buscando praticidade e contexto imediato.</p></div>
-        </div>
-        <div class="media-frame" data-reveal="image">
-          <img src="../assets/out/out-landing.png" alt="Landing Page Web — Out" loading="lazy" />
-        </div>
-        <p class="media-caption">Landing Page Web — captação de clientes e restaurantes parceiros</p>
+        <p class="media-caption">IDENTIDADE E AMBIENTAÇÃO OUT: PESSOAS DESCOBRINDO RESTAURANTES FORA DA ROTINA DO DELIVERY.</p>
       </div>
     </section>
 
+    <!-- 3. Modelo de Valor -->
+    <section class="section out-section">
+      <div class="container">
+        <div class="out-split-context" data-reveal>
+          <div class="out-split-context__left">
+            <span class="eyebrow">[ Modelo de Valor &amp; Problema ]</span>
+            <h2 class="out-section-title">No Out, o dono do restaurante só paga quando o cliente visita.</h2>
+          </div>
+          <div class="out-split-context__right">
+            <p class="out-split-context__p-primary">
+              As pessoas pedem cada vez mais fast-food e delivery, principalmente solteiros e casais jovens. Quando resolvem sair, dependem da dica de um amigo ou de uma busca genérica.
+            </p>
+            <p class="out-split-context__p-muted">
+              O Out dá um motivo concreto para sair de casa: o usuário recebe dinheiro na conta bancária quando visita, consome ou indica um restaurante. Nada de cupom que só vale dentro do app.
+            </p>
+          </div>
+        </div>
+        <div class="grid-3 out-pillars-grid" data-stagger>
+          <div class="ds-card ds-card--subtle out-pillar-card">
+            <span class="out-card-kicker">VISITA COM SENSOR</span>
+            <h3 class="out-card-title">Check-in validado no salão</h3>
+            <p class="ds-card__body">Um sensor no salão só libera o check-in quando o cliente está de fato dentro do restaurante. Cada visita rende, por exemplo, R$ 2.</p>
+          </div>
+          <div class="ds-card ds-card--subtle out-pillar-card">
+            <span class="out-card-kicker">CONSUMO &amp; INDICAÇÃO</span>
+            <h3 class="out-card-title">Cashback real em conta</h3>
+            <p class="ds-card__body">Depois de consumir, o usuário envia a nota fiscal com CPF pelo app e recebe parte do valor (por exemplo, 10% da conta). Se um amigo indicado visitar o lugar, ganha mais um bônus, como R$ 3.</p>
+          </div>
+          <div class="ds-card ds-card--subtle out-pillar-card">
+            <span class="out-card-kicker">PLATAFORMA ÚNICA</span>
+            <h3 class="out-card-title">Todos os restaurantes em um app</h3>
+            <p class="ds-card__body">Cada restaurante define seus valores de acordo com o ticket médio. Todos os parceiros ficam no mesmo app, sem precisar baixar um aplicativo por marca.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Processo & Estratégia -->
+    <section class="section out-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Processo &amp; Diretrizes Macro ]</span>
+          <h2 class="out-section-title">Cinco etapas da imersão à validação do conceito.</h2>
+          <p class="out-section-subtitle">
+            O objetivo era entender a experiência atual do restaurante, a marca e a relação entre equipe e clientes para desenhar uma jornada futura que desse para colocar em prática.
+          </p>
+        </div>
+
+        <div class="out-steps-grid" data-stagger>
+          <div class="ds-card out-step-card">
+            <h3 class="ds-card__title">Imersão</h3>
+            <p class="ds-card__body">Entendimento da marca, estratégia atual, entrevistas com stakeholders e leitura do ecossistema.</p>
+          </div>
+          <div class="ds-card out-step-card">
+            <h3 class="ds-card__title">Oficina</h3>
+            <p class="ds-card__body">Dois dias de brainstorm para mapear restrições, dores e oportunidades de serviço.</p>
+          </div>
+          <div class="ds-card out-step-card">
+            <h3 class="ds-card__title">Síntese</h3>
+            <p class="ds-card__body">50 referências analisadas e resumidas em 12 cartões com sinais de interação.</p>
+          </div>
+          <div class="ds-card out-step-card">
+            <h3 class="ds-card__title">Futuro</h3>
+            <p class="ds-card__body">História do cenário futuro, papel de cada ator e mapa da jornada completa.</p>
+          </div>
+          <div class="ds-card out-step-card">
+            <h3 class="ds-card__title">Conceito</h3>
+            <p class="ds-card__body">Wireframes, protótipo UI de alta fidelidade, testes A/B de fluxos e iterações finais.</p>
+          </div>
+        </div>
+
+        <div class="grid-2 out-evidence-grid" data-stagger>
+          <div class="ds-card ds-card--subtle out-evidence-card">
+            <span class="out-card-kicker">[ BENCHMARKING &amp; VARREDURA DE INTERAÇÃO ]</span>
+            <h3 class="out-card-title">50 fontes de inspiração → 12 sinais de interação</h3>
+            <p class="ds-card__body">
+              Estudamos como as pessoas buscam e reservam no TripAdvisor, TheFork e Primeira Mesa, e também em produtos fora do setor. Os 12 sinais principais ficaram divididos em 4 grupos:
+            </p>
+            <div class="out-chips">
+              <span class="out-chip">Primeiras impressões</span>
+              <span class="out-chip">Atendendo clientes</span>
+              <span class="out-chip">Colaboração com o cliente</span>
+              <span class="out-chip">Culturas internas</span>
+            </div>
+          </div>
+
+          <div class="ds-card ds-card--subtle out-evidence-card">
+            <span class="out-card-kicker">[ DIRETRIZ MACRO · AGENTE TRANSFORMADOR ]</span>
+            <h3 class="out-card-title">4 pilares para levar a experiência do app até o salão</h3>
+            <div class="out-macro-pillars">
+              <span class="out-macro-pillar">
+                <img class="out-macro-pillar__dot" src="../assets/out/pillar-dot-1.svg" alt="" width="10" height="10" />
+                Relação personalizada
+              </span>
+              <span class="out-macro-pillar">
+                <img class="out-macro-pillar__dot" src="../assets/out/pillar-dot-2.svg" alt="" width="10" height="10" />
+                Experiência coletiva
+              </span>
+              <span class="out-macro-pillar">
+                <img class="out-macro-pillar__dot" src="../assets/out/pillar-dot-3.svg" alt="" width="10" height="10" />
+                Progresso visível
+              </span>
+              <span class="out-macro-pillar">
+                <img class="out-macro-pillar__dot" src="../assets/out/pillar-dot-4.svg" alt="" width="10" height="10" />
+                Do digital para o presencial
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Ecossistema & Jornada -->
+    <section class="section out-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Arquétipos, Ecossistema &amp; Jornada Futura ]</span>
+          <h2 class="out-section-title">A operação do restaurante e a experiência do cliente, lado a lado.</h2>
+          <p class="out-section-subtitle">
+            Mapear quem trabalha no restaurante mostrou onde o atendimento atual deixa a equipe sem apoio. Com isso, montamos a jornada futura em 8 grandes etapas.
+          </p>
+        </div>
+
+        <div class="grid-3 out-actors-grid" data-stagger>
+          <div class="ds-card out-actor-card">
+            <h3 class="ds-card__title">Funcionário / Garçom</h3>
+            <p class="ds-card__body">Precisa dar conta das tarefas do dia sem erros, para ter tempo de receber bem cada cliente.</p>
+          </div>
+          <div class="ds-card out-actor-card">
+            <h3 class="ds-card__title">Gerente</h3>
+            <p class="ds-card__body">Precisa melhorar a imagem da marca, dentro e fora da equipe, com mudanças na experiência que dê para medir.</p>
+          </div>
+          <div class="ds-card out-actor-card">
+            <h3 class="ds-card__title">Gestor</h3>
+            <p class="ds-card__body">Precisa fazer o negócio crescer com planejamento, colaboração e retorno que dê para medir.</p>
+          </div>
+        </div>
+
+        <div class="out-journey-stage" data-reveal="image">
+          <img src="../assets/out/out-journey-map.png" alt="Mapa da Viagem do Estado Futuro" loading="lazy" />
+        </div>
+        <p class="media-caption">MAPA DA JORNADA FUTURA: GROWING CLIENT BASE, QUALIFYING PROSPECTS E RUNNING MEETINGS.</p>
+      </div>
+    </section>
+
+    <!-- 6. Pesquisa com Usuários -->
+    <section class="section out-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Pesquisa com Usuários &amp; Comportamento ]</span>
+          <h2 class="out-section-title">O que ouvimos nas entrevistas e transformamos em decisões de UI.</h2>
+          <p class="out-section-subtitle">
+            Entrevistas qualitativas e análise de uso em apps de alimentação mostraram quais informações fazem alguém decidir sair para jantar.
+          </p>
+        </div>
+
+        <div class="out-research-split" data-stagger>
+          <div class="out-behavior-card">
+            <span class="pill-lime">DESCOBERTA COMPORTAMENTAL</span>
+            <div class="out-behavior-stat">
+              <span class="out-behavior-stat__num">~80%</span>
+              <p class="out-behavior-stat__lead">
+                dos usuários abrem apps de comida quando já estão de saída e não conhecem as opções por perto.
+              </p>
+            </div>
+            <div class="out-behavior-divider" aria-hidden="true"></div>
+            <div class="out-behavior-stat">
+              <h3 class="out-behavior-stat__subhead">8 em 10 usuários</h3>
+              <p class="out-behavior-stat__body">
+                usaram a busca quando ela pedia o endereço da faculdade ou do trabalho e sugeria restaurantes por perto. Nas entrevistas (n=5), 4 pessoas continuaram interessadas na proposta do Out.
+              </p>
+            </div>
+          </div>
+
+          <div class="out-criteria-grid">
+            <div class="ds-card ds-card--subtle out-criteria-card">
+              <h3 class="out-card-title">Proximidade contextual</h3>
+              <p class="ds-card__body">Achar rápido um restaurante perto da faculdade ou do trabalho, na hora em que bate a vontade.</p>
+            </div>
+            <div class="ds-card ds-card--subtle out-criteria-card">
+              <h3 class="out-card-title">Estacionamento gratuito</h3>
+              <p class="ds-card__body">Saber antes de sair se o restaurante tem estacionamento grátis.</p>
+            </div>
+            <div class="ds-card ds-card--subtle out-criteria-card">
+              <h3 class="out-card-title">Brinquedoteca</h3>
+              <p class="ds-card__body">Filtro para famílias que precisam saber se o lugar tem espaço kids.</p>
+            </div>
+            <div class="ds-card ds-card--subtle out-criteria-card">
+              <h3 class="out-card-title">Rolha liberada</h3>
+              <p class="ds-card__body">Destaque para quem não cobra rolha, detalhe que pesa em encontros e jantares.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Protótipo App iOS -->
+    <section class="section out-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Protótipo de Alta Fidelidade · App iOS ]</span>
+          <h2 class="out-section-title">Descoberta rápida, filtros na listagem e perfil completo do restaurante.</h2>
+          <p class="out-section-subtitle">
+            Levar os filtros mais usados (preço, bairro, cozinha e diferenciais) para a própria listagem encurtou o caminho até a reserva.
+          </p>
+        </div>
+
+        <div class="out-ios-showcase" data-stagger>
+          <div class="out-ios-col">
+            <div class="out-ios-phone">
+              <img src="../assets/out/out-ios-taypa.png" alt="Card Taypá · Lago Sul" loading="lazy" />
+            </div>
+            <div class="out-ios-caption">
+              <span class="out-card-kicker">DESTAQUE &amp; RESERVA</span>
+              <h3 class="out-ios-caption__title">Card Taypá · Lago Sul</h3>
+              <p class="out-ios-caption__desc">Foto grande do prato, 58 avaliações, distância (8,5 min), endereço e botão de reserva.</p>
+            </div>
+          </div>
+
+          <div class="out-ios-col">
+            <div class="out-ios-phone">
+              <img src="../assets/out/out-ios-home.png" alt="Home · Brasília/DF" loading="lazy" />
+            </div>
+            <div class="out-ios-caption">
+              <span class="out-card-kicker">DESCOBERTA CONTEXTUAL</span>
+              <h3 class="out-ios-caption__title">Home · Brasília/DF</h3>
+              <p class="out-ios-caption__desc">Atalho rápido "agora", curadoria por ocasião (Jantar Romântico) e listagem com selo Dobro ou 50%.</p>
+            </div>
+          </div>
+
+          <div class="out-ios-col">
+            <div class="out-ios-phone">
+              <img src="../assets/out/out-ios-filters.png" alt="Período, Bairro e Diferenciais" loading="lazy" />
+            </div>
+            <div class="out-ios-caption">
+              <span class="out-card-kicker">FILTROS DE DECISÃO</span>
+              <h3 class="out-ios-caption__title">Período, Bairro &amp; Diferenciais</h3>
+              <p class="out-ios-caption__desc">Compare por período, preço, cozinha, bairro e pelos diferenciais que apareceram na pesquisa.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="out-profile-deepdive" data-reveal>
+          <div class="out-rubaiyat-stage">
+            <img src="../assets/out/out-ios-rubaiyat.png" alt="Tela Completa — Perfil Rubaiyat" loading="lazy" />
+            <p class="media-caption">FLUXO COMPLETO DE PERFIL (RUBAIYAT · ASA SUL): GALERIA, CUPONS, AVALIAÇÕES, MAPA E DETALHES.</p>
+          </div>
+
+          <div class="out-profile-decisions">
+            <span class="eyebrow">[ PERFIL COMPLETO DO RESTAURANTE · RUBAIYAT ]</span>
+            <h3 class="out-sub-title">Tudo o que ajuda a decidir, numa única rolagem.</h3>
+            <p class="out-sub-lead">
+              Reorganizei o card do restaurante e a página de detalhes para mostrar primeiro o que leva a pessoa do interesse ao check-in. As visualizações da página de detalhes subiram 25% e os leads, 5%.
+            </p>
+
+            <div class="ds-card out-decision-card">
+              <span class="out-card-kicker">CABEÇALHO &amp; AÇÕES RÁPIDAS</span>
+              <h4 class="ds-card__title">Informação essencial acima da dobra</h4>
+              <p class="ds-card__body">Galeria de fotos em carrossel, categoria (Argentino, Steakhouse), distância em tempo real (Asa Sul · 2km), horário de fechamento, nota 4,5 e atalhos para "Meu Roteiro" e "Ver Cardápio".</p>
+            </div>
+
+            <div class="ds-card out-decision-card">
+              <span class="out-card-kicker">BENEFÍCIOS &amp; CUPONS VISÍVEIS</span>
+              <h4 class="ds-card__title">Proposta de valor sem cliques extras</h4>
+              <p class="ds-card__body">Os benefícios ("O Dobro ou 50% de Desconto") aparecem logo abaixo do resumo do restaurante, bem na hora em que a pessoa decide se vai.</p>
+            </div>
+
+            <div class="ds-card out-decision-card">
+              <span class="out-card-kicker">PROVA SOCIAL ESCANEÁVEL</span>
+              <h4 class="ds-card__title">O que acharam (4,5 de 5 · 67 avaliações)</h4>
+              <p class="ds-card__body">Histograma de avaliações que se entende de relance, pensado para quem está consultando no caminho.</p>
+            </div>
+
+            <div class="ds-card out-decision-card">
+              <span class="out-card-kicker">CONTEXTO FÍSICO &amp; DIFERENCIAIS</span>
+              <h4 class="ds-card__title">Mapa interativo, rota e ficha completa</h4>
+              <p class="ds-card__body">Mapa embutido com atalho "Como Chegar?", endereço, telefone, site, horários de funcionamento e selos de diferenciais validados na pesquisa (estacionamento, brinquedoteca, rolha).</p>
+            </div>
+
+            <div class="ds-card out-decision-card">
+              <span class="out-card-kicker">FILTROS ANTECIPADOS NA LISTAGEM</span>
+              <h4 class="ds-card__title">Menos atrito até a reserva</h4>
+              <p class="ds-card__body">Preço, bairro e cozinha eram os filtros mais consultados. Colocá-los direto na listagem acelerou o funil e fez as pessoas usarem os filtros com mais frequência.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Extensão Web & Resultados -->
+    <section class="section out-section out-section--last">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Extensão Web &amp; Resultados ]</span>
+          <h2 class="out-section-title">A mesma proposta na web, com resultado medido.</h2>
+          <p class="out-section-subtitle">
+            Da listagem no app, o projeto chegou à web com uma busca direta e um layout limpo, fácil de escanear.
+          </p>
+        </div>
+
+        <div class="grid-4 out-kpi-grid" data-stagger>
+          <div class="ds-card ds-card--dark out-kpi-card">
+            <span class="metric-val">+25%</span>
+            <h3 class="ds-card__title">Views na página de detalhes</h3>
+            <p class="ds-card__body">Mais visualizações da página do restaurante depois do novo card e da nova hierarquia.</p>
+          </div>
+          <div class="ds-card ds-card--subtle out-kpi-card">
+            <span class="metric-val">+5%</span>
+            <h3 class="ds-card__title">Aumento nos leads</h3>
+            <p class="ds-card__body">Mais leads vindos do novo fluxo de listagem e detalhes.</p>
+          </div>
+          <div class="ds-card ds-card--subtle out-kpi-card">
+            <span class="metric-val">8 / 10</span>
+            <h3 class="ds-card__title">Adoção da busca</h3>
+            <p class="ds-card__body">Usaram a busca por proximidade da faculdade ou do trabalho.</p>
+          </div>
+          <div class="ds-card ds-card--subtle out-kpi-card">
+            <span class="metric-val">4 / 5</span>
+            <h3 class="ds-card__title">Validação do conceito</h3>
+            <p class="ds-card__body">Entrevistados seguiram interessados no cashback por visita presencial.</p>
+          </div>
+        </div>
+
+        <div class="out-web-showcase" data-reveal="image">
+          <div class="out-web-stage">
+            <img src="../assets/out/out-web-landing.png" alt="Landing Page Web — Out" loading="lazy" />
+          </div>
+          <p class="media-caption">VERSÃO WEB DO OUT: "GANHE DINHEIRO CONHECENDO RESTAURANTES." BUSCA DIRETA E PROPOSTA DE VALOR NA PRIMEIRA DOBRA.</p>
+        </div>
+
+        <div class="out-conclusion-card" data-reveal>
+          <div class="out-conclusion-card__text">
+            <span class="out-card-kicker">[ CONCLUSÃO ]</span>
+            <p class="out-conclusion-card__body">
+              O Out foi além de melhorar uma listagem de restaurantes. A ideia é tirar as pessoas da rotina do delivery, mostrando a informação certa na hora em que elas decidem sair de casa.
+            </p>
+          </div>
+          <div class="out-source-badge">
+            <span class="out-source-badge__label">CASE ORIGINAL</span>
+            <a class="out-source-badge__link" href="https://www.behance.net/gallery/116555153/Out-UXUI" target="_blank" rel="noreferrer">behance.net/gallery/116555153/Out-UXUI</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Next Case Band -->
     <section class="next-case-band">
       <div class="container" data-reveal>
         <div class="next-case-card">
@@ -173,6 +462,7 @@
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/main.js"></script>
 </body>
 </html>

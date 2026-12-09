@@ -2,7 +2,7 @@
    Awwwards Editorial Curtain Page Transitions & Scroll Reveals
    ============================================================ */
 
-/* 2-Layer Editorial Page-Break Curtain */
+/* 2-Layer Editorial Page-Break Curtain (1s Lime Preloader + Giant Case Title) */
 .page-curtain {
   position: fixed;
   inset: 0;
@@ -12,74 +12,118 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
+  padding: 32px;
 }
 
 .page-curtain__bg {
   position: absolute;
   inset: 0;
-  background: #0a0a0a;
-  transform: translateY(100%);
+  background: var(--color-bg-dark);
+  transform: translateY(102%);
   will-change: transform;
 }
 
 .page-curtain__lime {
   position: absolute;
-  left: 0;
-  right: 0;
-  top: 0;
-  height: 100%;
+  inset: 0;
   background: var(--color-accent-lime);
-  transform: translateY(100%);
+  transform: translateY(102%);
   will-change: transform;
 }
 
-.page-curtain__label {
+.page-curtain__content {
   position: relative;
   z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  max-width: min(1240px, 92vw);
+  text-align: center;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.28s ease, transform 0.48s var(--ease-out-expo);
+}
+
+.page-curtain__kicker {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   font-family: var(--font-mono);
-  font-size: 13px;
-  letter-spacing: 0.08em;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #ffffff;
-  opacity: 0;
-  transform: translateY(12px);
-  transition: opacity 0.25s ease, transform 0.35s var(--ease-out-expo);
+  color: var(--color-ink-primary);
 }
-.page-curtain__label::before {
+.page-curtain__kicker::before {
   content: '';
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--color-accent-lime);
+  background: var(--color-ink-primary);
 }
 
-/* State: Entering page (starts covered, lifts upward revealing page) */
+.page-curtain__label {
+  font-family: var(--font-sans);
+  font-size: clamp(38px, 8.2vw, 116px);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  color: var(--color-ink-primary);
+  text-wrap: balance;
+}
+
+.page-curtain__bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  height: 3px;
+  background: rgba(0, 0, 0, 0.14);
+  opacity: 0;
+}
+.page-curtain__bar-fill {
+  height: 100%;
+  width: 100%;
+  background: var(--color-ink-primary);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+/* State: Entering page (starts covered in lime, lifts upward revealing page) */
 .page-curtain.is-entering .page-curtain__bg {
   transform: translateY(0%);
-  animation: curtainLiftUp 0.72s var(--ease-editorial) 0.06s forwards;
+  animation: curtainLiftUp 0.62s var(--ease-editorial) 0.14s forwards;
 }
 .page-curtain.is-entering .page-curtain__lime {
   transform: translateY(0%);
-  animation: curtainLiftUp 0.56s var(--ease-editorial) 0.16s forwards;
+  animation: curtainLiftUp 0.54s var(--ease-editorial) 0.04s forwards;
 }
 
-/* State: Leaving page (sweeps up from bottom with lime leading edge) */
+/* State: Leaving page (sweeps up to solid lime with giant case title, holds ~1s) */
 .page-curtain.is-leaving {
   pointer-events: auto;
 }
-.page-curtain.is-leaving .page-curtain__lime {
-  animation: curtainCoverUp 0.42s var(--ease-editorial) forwards;
-}
 .page-curtain.is-leaving .page-curtain__bg {
-  animation: curtainCoverUp 0.52s var(--ease-editorial) 0.07s forwards;
+  animation: curtainCoverUp 0.34s var(--ease-editorial) forwards;
 }
-.page-curtain.is-leaving .page-curtain__label {
+.page-curtain.is-leaving .page-curtain__lime {
+  animation: curtainCoverUp 0.42s var(--ease-editorial) 0.05s forwards;
+}
+.page-curtain.is-leaving .page-curtain__content {
   opacity: 1;
   transform: translateY(0);
-  transition-delay: 0.22s;
+  transition-delay: 0.2s;
+}
+.page-curtain.is-leaving .page-curtain__bar {
+  opacity: 1;
+  transition: opacity 0.2s ease 0.22s;
+}
+.page-curtain.is-leaving .page-curtain__bar-fill {
+  animation: curtainProgress 0.85s cubic-bezier(0.25, 0.1, 0.25, 1) 0.2s forwards;
 }
 
 @keyframes curtainLiftUp {
@@ -90,6 +134,11 @@
 @keyframes curtainCoverUp {
   0%   { transform: translateY(102%); }
   100% { transform: translateY(0%); }
+}
+
+@keyframes curtainProgress {
+  0%   { transform: scaleX(0); }
+  100% { transform: scaleX(1); }
 }
 
 /* Editorial Scroll Reveals */

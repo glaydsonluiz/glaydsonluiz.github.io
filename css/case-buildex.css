@@ -1,0 +1,481 @@
+/* ============================================================
+   Case Study — Buildex CRM (Figma Parity: Desktop 1440 / Tablet 768 / Mobile 390)
+   ============================================================ */
+
+/* Hero */
+.buildex-hero {
+  padding-top: 68px;
+  padding-bottom: 48px;
+}
+
+.buildex-hero__tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.buildex-hero__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-muted);
+}
+
+.buildex-hero__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: var(--color-accent-lime);
+  color: var(--color-ink-primary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 13px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.buildex-hero__title {
+  font-size: clamp(44px, 6.11vw, 88px);
+  font-weight: 400;
+  line-height: 1.045;
+  letter-spacing: -0.04em;
+  color: var(--color-ink-primary);
+  margin-bottom: 36px;
+}
+
+.buildex-hero__lead {
+  font-size: clamp(17px, 1.55vw, 22px);
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--color-ink-muted);
+  max-width: 960px;
+  margin-bottom: 36px;
+}
+
+.buildex-specs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
+  padding: 26px 0;
+  border-top: 1px solid var(--color-border-hair);
+  border-bottom: 1px solid var(--color-border-hair);
+}
+
+.buildex-specs__item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.buildex-specs__label {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--color-ink-muted);
+}
+
+.buildex-specs__val {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--color-ink-primary);
+}
+
+/* Hero Visual */
+.buildex-hero-visual {
+  padding-bottom: 72px;
+}
+
+.buildex-caption {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--color-ink-muted);
+  margin-top: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+/* Contexto & Problema */
+.buildex-context {
+  padding-bottom: 72px;
+}
+
+.buildex-context__row {
+  border-top: 1px solid var(--color-border-hair);
+  padding-top: 36px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px;
+  align-items: start;
+}
+
+.buildex-context__left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.buildex-eyebrow-sans {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--color-ink-muted);
+}
+
+.buildex-context__title {
+  font-size: clamp(28px, 2.65vw, 38px);
+  font-weight: 400;
+  line-height: 1.16;
+  letter-spacing: -0.03em;
+  color: var(--color-ink-primary);
+  max-width: 560px;
+}
+
+.buildex-context__right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 28px;
+  min-width: 0;
+}
+
+.buildex-context__lead {
+  font-size: clamp(16px, 1.35vw, 19px);
+  font-weight: 400;
+  line-height: 1.53;
+  color: var(--color-ink-primary);
+  max-width: 640px;
+}
+
+.buildex-context__body {
+  font-size: clamp(15px, 1.2vw, 17px);
+  font-weight: 400;
+  line-height: 1.53;
+  color: var(--color-ink-muted);
+  max-width: 640px;
+}
+
+/* Capacidades — 6 Módulos Integrados */
+.buildex-capabilities {
+  background: var(--color-bg-subtle);
+  border-top: 1px solid var(--color-border-hair);
+  border-bottom: 1px solid var(--color-border-hair);
+  padding: 72px 0 80px;
+}
+
+.buildex-capabilities__header {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  margin-bottom: 36px;
+}
+
+.buildex-section-title {
+  font-size: clamp(28px, 2.95vw, 42px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--color-ink-primary);
+}
+
+.buildex-cap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 36px;
+}
+
+.buildex-cap-card {
+  background: var(--color-bg-canvas);
+  border: 1px solid var(--color-border-hair);
+  border-radius: var(--radius-card);
+  padding: 26px 26px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.buildex-cap-card__title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--color-ink-primary);
+}
+
+.buildex-cap-card__body {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-ink-muted);
+}
+
+/* Workspace em Movimento */
+.buildex-motion {
+  padding: 72px 0 40px;
+}
+
+.buildex-motion__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.buildex-motion__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.buildex-motion__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-accent-lime);
+  color: var(--color-ink-primary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 13px;
+  white-space: nowrap;
+}
+
+.buildex-motion__pill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-ink-primary);
+  flex-shrink: 0;
+}
+
+.buildex-motion__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.buildex-motion__frame {
+  position: relative;
+}
+
+.buildex-motion__hud {
+  position: absolute;
+  left: 23px;
+  bottom: 24px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(18, 19, 21, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+
+.buildex-motion__hud-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-accent-lime);
+  flex-shrink: 0;
+}
+
+.buildex-motion__hud-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--color-ink-inverse);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.buildex-motion__hud-bars {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.buildex-motion__hud-bar {
+  width: 12px;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.buildex-motion__hud-bar--active {
+  width: 28px;
+  background: var(--color-accent-lime);
+}
+
+/* Next Case Band Figma tuning */
+.buildex-next-card {
+  background: #121315;
+}
+
+.buildex-next-card .next-case-card__title {
+  font-size: clamp(22px, 2.25vw, 32px);
+  line-height: 1.19;
+  letter-spacing: -0.02em;
+}
+
+/* ============================================================
+   Tablet Breakpoint (<= 960px · 768px)
+   ============================================================ */
+@media (max-width: 960px) {
+  .buildex-hero {
+    padding-top: 52px;
+    padding-bottom: 40px;
+  }
+
+  .buildex-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .buildex-hero-visual {
+    padding-bottom: 56px;
+  }
+
+  .buildex-context {
+    padding-bottom: 56px;
+  }
+
+  .buildex-context__row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .buildex-context__right {
+    padding-top: 0;
+  }
+
+  .buildex-capabilities {
+    padding: 56px 0 64px;
+  }
+
+  .buildex-capabilities__header {
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .buildex-cap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 16px;
+  }
+
+  .buildex-motion {
+    padding: 56px 0 36px;
+  }
+
+  .buildex-motion__header {
+    align-items: flex-start;
+  }
+}
+
+/* ============================================================
+   Mobile Breakpoint (<= 600px · 390px)
+   ============================================================ */
+@media (max-width: 600px) {
+  .buildex-hero {
+    padding-top: 40px;
+    padding-bottom: 32px;
+  }
+
+  .buildex-hero__tags {
+    margin-bottom: 24px;
+  }
+
+  .buildex-hero__title {
+    margin-bottom: 20px;
+  }
+
+  .buildex-hero__lead {
+    margin-bottom: 28px;
+  }
+
+  .buildex-specs {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 20px 0;
+  }
+
+  .buildex-specs__val {
+    font-size: 15px;
+  }
+
+  .buildex-hero-visual {
+    padding-bottom: 48px;
+  }
+
+  .buildex-context {
+    padding-bottom: 48px;
+  }
+
+  .buildex-context__row {
+    padding-top: 28px;
+  }
+
+  .buildex-capabilities {
+    padding: 48px 0 56px;
+  }
+
+  .buildex-cap-grid {
+    grid-template-columns: 1fr;
+    row-gap: 14px;
+  }
+
+  .buildex-cap-card {
+    padding: 20px;
+  }
+
+  .buildex-motion {
+    padding: 48px 0 32px;
+  }
+
+  .buildex-motion__header {
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .buildex-motion__hud {
+    left: 12px;
+    bottom: 12px;
+    gap: 8px;
+    padding: 6px 10px;
+  }
+
+  .buildex-motion__hud-label {
+    font-size: 9px;
+  }
+
+  .buildex-motion__hud-bar {
+    width: 8px;
+  }
+
+  .buildex-motion__hud-bar--active {
+    width: 18px;
+  }
+}

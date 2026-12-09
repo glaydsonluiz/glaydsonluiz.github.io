@@ -1,0 +1,389 @@
+/* ============================================================
+   Case Agrovia Smart Farming — Page-specific styles
+   Figma source: 2F2sijwhvRCh2Gs6LUKQXd · Frame 35:2776
+   ============================================================ */
+
+/* Hero (35:2794) */
+.agrovia-hero {
+  padding-top: 68px;
+  padding-bottom: 48px;
+}
+
+.agrovia-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.agrovia-hero__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-muted);
+}
+
+.agrovia-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: var(--color-accent-lime);
+  color: var(--color-ink-primary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.3;
+  width: fit-content;
+}
+
+.agrovia-hero__title {
+  font-size: clamp(40px, 5.83vw, 84px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  color: var(--color-ink-primary);
+  margin-bottom: 36px;
+}
+
+.agrovia-hero__lead {
+  font-size: clamp(17px, 1.53vw, 22px);
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--color-ink-muted);
+  max-width: 960px;
+  margin-bottom: 36px;
+}
+
+.agrovia-specs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
+  padding: 26px 0;
+  border-top: 1px solid var(--color-border-hair);
+  border-bottom: 1px solid var(--color-border-hair);
+}
+
+.agrovia-specs__item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.agrovia-specs__label {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--color-ink-muted);
+}
+
+.agrovia-specs__val {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--color-ink-primary);
+}
+
+/* Hero Visual (35:2814) */
+.agrovia-hero-visual {
+  padding-bottom: 72px;
+}
+
+.agrovia-video-frame {
+  position: relative;
+}
+
+.agrovia-motion-hud {
+  position: absolute;
+  left: 23px;
+  bottom: 24px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(18, 19, 21, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+
+.agrovia-motion-hud__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-accent-lime);
+  flex-shrink: 0;
+}
+
+.agrovia-motion-hud__label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--color-ink-inverse);
+  white-space: nowrap;
+}
+
+.agrovia-motion-hud__bars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.agrovia-motion-hud__bar {
+  height: 4px;
+  width: 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.agrovia-motion-hud__bar--active {
+  width: 28px;
+  background: var(--color-accent-lime);
+}
+
+.agrovia-motion-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.agrovia-motion-caption__text {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  color: var(--color-ink-muted);
+}
+
+.agrovia-motion-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-accent-lime);
+  color: var(--color-ink-primary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.agrovia-motion-pill__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-ink-primary);
+  flex-shrink: 0;
+}
+
+/* Contexto (35:2817) */
+.agrovia-context {
+  padding-bottom: 72px;
+}
+
+.agrovia-context__row {
+  border-top: 1px solid var(--color-border-hair);
+  padding-top: 36px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px;
+  align-items: start;
+}
+
+.agrovia-context__left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.agrovia-section-label {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--color-ink-muted);
+}
+
+.agrovia-context__title {
+  font-size: clamp(28px, 2.64vw, 38px);
+  font-weight: 400;
+  line-height: 1.16;
+  letter-spacing: -0.03em;
+  color: var(--color-ink-primary);
+  max-width: 560px;
+}
+
+.agrovia-context__right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 28px;
+}
+
+.agrovia-context__lead {
+  font-size: clamp(17px, 1.32vw, 19px);
+  font-weight: 400;
+  line-height: 1.53;
+  color: var(--color-ink-primary);
+  max-width: 640px;
+}
+
+.agrovia-context__body {
+  font-size: clamp(15px, 1.18vw, 17px);
+  font-weight: 400;
+  line-height: 1.53;
+  color: var(--color-ink-muted);
+  max-width: 640px;
+}
+
+/* Responsive Board (35:2825) */
+.agrovia-board {
+  background: var(--color-bg-subtle);
+  border-top: 1px solid var(--color-border-hair);
+  border-bottom: 1px solid var(--color-border-hair);
+  padding: 72px 0;
+}
+
+.agrovia-board__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.agrovia-board__title {
+  font-size: clamp(28px, 2.92vw, 42px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--color-ink-primary);
+}
+
+.agrovia-board__caption {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+  color: var(--color-ink-muted);
+}
+
+/* Next Case Band refinement (35:2830) */
+.agrovia-next-card {
+  background: #121315;
+}
+
+.agrovia-next-card .next-case-card__eyebrow {
+  letter-spacing: 0.06em;
+}
+
+.agrovia-next-card .next-case-card__title {
+  font-size: clamp(22px, 2.22vw, 32px);
+  line-height: 1.19;
+}
+
+/* Tablet (<= 960px) */
+@media (max-width: 960px) {
+  .agrovia-hero {
+    padding-top: 48px;
+    padding-bottom: 36px;
+  }
+
+  .agrovia-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 24px;
+  }
+
+  .agrovia-hero-visual {
+    padding-bottom: 56px;
+  }
+
+  .agrovia-context {
+    padding-bottom: 56px;
+  }
+
+  .agrovia-context__row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .agrovia-context__right {
+    padding-top: 0;
+  }
+
+  .agrovia-board {
+    padding: 56px 0;
+  }
+
+  .agrovia-board__inner {
+    gap: 24px;
+  }
+}
+
+/* Mobile (<= 600px) */
+@media (max-width: 600px) {
+  .agrovia-hero {
+    padding-top: 36px;
+    padding-bottom: 28px;
+  }
+
+  .agrovia-hero__meta,
+  .agrovia-hero__title,
+  .agrovia-hero__lead {
+    margin-bottom: 24px;
+  }
+
+  .agrovia-specs {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 20px 0;
+  }
+
+  .agrovia-hero-visual {
+    padding-bottom: 40px;
+  }
+
+  .agrovia-motion-hud {
+    left: 12px;
+    bottom: 12px;
+    padding: 6px 10px;
+    gap: 8px;
+  }
+
+  .agrovia-motion-hud__label {
+    font-size: 10px;
+  }
+
+  .agrovia-motion-hud__bars {
+    display: none;
+  }
+
+  .agrovia-context {
+    padding-bottom: 40px;
+  }
+
+  .agrovia-context__row {
+    padding-top: 28px;
+  }
+
+  .agrovia-board {
+    padding: 40px 0;
+  }
+
+  .agrovia-board__inner {
+    gap: 20px;
+  }
+}

@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/tokens.css" />
   <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/case-komeco.css" />
   <link rel="stylesheet" href="../css/animations.css" />
 </head>
 <body>
@@ -46,10 +47,11 @@
   </aside>
 
   <main>
+    <!-- 1. HERO -->
     <section class="case-hero">
       <div class="container">
         <div class="case-hero__tags hero-enter">
-          <span class="eyebrow">[ UX/UI · Redesign · B2B e B2C ]</span>
+          <span class="eyebrow">[ UX/UI · REDESIGN · B2B E B2C ]</span>
           <span class="pill-lime">DIMENSIONADOR WEB · +40 MIL SIMULAÇÕES EM 6 MESES</span>
         </div>
         <h1 class="case-hero__title hero-enter-2">Dimensionador Komeco</h1>
@@ -65,89 +67,291 @@
       </div>
     </section>
 
+    <!-- 2. HERO VISUAL -->
     <section class="case-hero-visual">
       <div class="container">
-        <div class="media-frame" data-reveal="image">
-          <img src="../assets/komeco/komeco-cover.png" alt="Dimensionador Komeco em uso" />
+        <div class="media-frame komeco-hero-frame" data-reveal="image">
+          <img src="../assets/komeco/komeco-cover.png" alt="O novo dimensionador Komeco em uso no monitor e no notebook do time" />
         </div>
-        <p class="media-caption">Dimensionador Web Komeco — usado em loja, em visita comercial e pelo cliente final</p>
+        <p class="media-caption">O novo dimensionador em uso no dia a dia: simulação aberta no monitor e no notebook do time.</p>
       </div>
     </section>
 
-    <!-- CONTEXTO & PROBLEMA -->
+    <!-- 3. CONTEXTO & PROBLEMA -->
     <section class="section">
       <div class="container">
         <div class="editorial-split" data-reveal>
           <div>
-            <span class="eyebrow">[ Contexto & Problema ]</span>
+            <span class="eyebrow">[ Contexto &amp; Problema ]</span>
             <h2 class="section-title" style="margin-top:8px">O dimensionador existia, mas não ajudava ninguém a decidir.</h2>
           </div>
-          <p class="section-subtitle">
-            A versão anterior entregava apenas quatro ícones soltos sobre um fundo genérico — sem explicar o que cada equipamento faz, sem hierarquia de marca e sem suporte responsivo para representantes em campo.
-          </p>
+          <div class="komeco-context-copy">
+            <p class="komeco-context-copy__lead">
+              A versão antiga era uma página azul com quatro ícones: piscina, filtro de areia, gerador de cloro e desumidificador. Sem título, sem explicação. Na auditoria, ficou claro que ela só funcionava para quem já chegava sabendo qual simulação queria fazer.
+            </p>
+            <p class="komeco-context-copy__sub">
+              Só que o dimensionador tem três públicos bem diferentes: o cliente que simula pelo site, o representante que abre a ferramenta durante a visita e o vendedor interno que transforma a simulação em orçamento. O redesign precisava servir aos três.
+            </p>
+          </div>
         </div>
 
-        <div class="media-frame" style="margin-bottom:32px" data-reveal="image">
-          <img src="../assets/komeco/komeco-old.png" alt="Versão antiga do Dimensionador Komeco" loading="lazy" />
+        <div class="komeco-stage-wrap" data-reveal="image">
+          <div class="komeco-stage komeco-stage--old">
+            <div class="komeco-laptop komeco-laptop--old">
+              <div class="komeco-laptop__bezel">
+                <span class="komeco-laptop__camera" aria-hidden="true"></span>
+                <div class="komeco-laptop__screen">
+                  <img src="../assets/komeco/komeco-old.png" alt="Layout antigo do Dimensionador Komeco com quatro opções espalhadas sobre fundo azul" loading="lazy" />
+                </div>
+              </div>
+              <div class="komeco-laptop__base" aria-hidden="true">
+                <span class="komeco-laptop__notch"></span>
+              </div>
+            </div>
+          </div>
+          <p class="media-caption">Layout antigo: quatro opções sem ordem de leitura, sem explicação e fora da identidade da marca.</p>
         </div>
 
         <div class="grid-4" data-stagger>
-          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Hierarquia</h3><p class="ds-card__body">Quatro ícones soltos sem explicação ou ponto de entrada claro.</p></div>
-          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Contexto</h3><p class="ds-card__body">Sem orientação sobre o que o usuário precisa informar para dimensionar.</p></div>
-          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Marca</h3><p class="ds-card__body">Desconectado da identidade visual e da autoridade técnica da Komeco.</p></div>
-          <div class="ds-card ds-card--subtle"><h3 class="ds-card__title">Alcance</h3><p class="ds-card__body">Sem adaptação responsiva para tablets e celulares usados em vendas externas.</p></div>
+          <div class="ds-card ds-card--subtle">
+            <h3 class="ds-card__title">Cards sem ordem de leitura</h3>
+            <p class="ds-card__body">As opções ficavam espalhadas pela tela, com uma delas sozinha lá embaixo. Não dava para saber por onde começar.</p>
+          </div>
+          <div class="ds-card ds-card--subtle">
+            <h3 class="ds-card__title">Nada explicava a ferramenta</h3>
+            <p class="ds-card__body">Nenhum título, nenhum benefício, nenhuma pista do que a pessoa receberia ao final da simulação.</p>
+          </div>
+          <div class="ds-card ds-card--subtle">
+            <h3 class="ds-card__title">Longe da identidade Komeco</h3>
+            <p class="ds-card__body">O fundo azul texturizado brigava com os cards e não tinha nada do vermelho da Komeco.</p>
+          </div>
+          <div class="ds-card ds-card--subtle">
+            <h3 class="ds-card__title">Feito só para quem já sabe</h3>
+            <p class="ds-card__body">Servia a quem já vinha decidido. Quem ainda pesquisava, ou o representante tentando convencer um cliente, ficava sem apoio.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- PÚBLICOS -->
-    <section class="section section--subtle">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="eyebrow">[ Públicos ]</span>
-          <h2 class="section-title">Uma ferramenta, três jeitos de usar.</h2>
-        </div>
-        <div class="grid-3" data-stagger>
-          <div class="ds-card"><span class="pill-lime">B2C</span><h3 class="ds-card__title">Cliente final</h3><p class="ds-card__body">Precisa entender em linguagem simples qual equipamento resolve a sua piscina sem jargão técnico.</p></div>
-          <div class="ds-card"><span class="pill-lime">B2B · CAMPO</span><h3 class="ds-card__title">Representante</h3><p class="ds-card__body">Simula no celular ou tablet durante a visita ao cliente, com resposta rápida e confiável.</p></div>
-          <div class="ds-card"><span class="pill-lime">B2B · INTERNO</span><h3 class="ds-card__title">Vendedor interno</h3><p class="ds-card__body">Usa no desktop para especificar rapidamente e fechar orçamentos com precisão técnica.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- RESULTADOS & RESPONSIVO -->
+    <!-- 4. PÚBLICOS -->
     <section class="section">
       <div class="container">
         <div class="section-header" data-reveal>
-          <span class="eyebrow">[ Resultados & Responsivo ]</span>
-          <h2 class="section-title">+40 mil simulações em 6 meses.</h2>
-          <p class="section-subtitle">Em toda a sua vida anterior, o simulador havia registrado cerca de 14 mil simulações. Nos primeiros 6 meses após o redesign, o volume quase triplicou.</p>
+          <span class="eyebrow">[ Quem usa o dimensionador ]</span>
+          <h2 class="section-title">Uma ferramenta, três jeitos de usar.</h2>
+          <p class="section-subtitle komeco-subtitle">
+            Antes de mexer no layout, mapeei quem depende do dimensionador e o que cada pessoa precisa levar dele. A nova tela resolve os três casos sem criar caminhos separados.
+          </p>
         </div>
-
-        <div class="grid-4" style="margin-bottom:40px" data-stagger>
-          <div class="ds-card ds-card--dark"><span class="metric-val">+40 mil</span><h3 class="ds-card__title">Simulações em 6 meses</h3><p class="ds-card__body">Adoção acelerada por clientes, representantes e equipe comercial.</p></div>
-          <div class="ds-card ds-card--subtle"><span class="metric-val">14 mil</span><h3 class="ds-card__title">Histórico anterior</h3><p class="ds-card__body">Total acumulado durante toda a existência da versão antiga.</p></div>
-          <div class="ds-card ds-card--subtle"><span class="metric-val">~3×</span><h3 class="ds-card__title">Salto de uso</h3><p class="ds-card__body">Crescimento imediato na conclusão de simulações em todos os dispositivos.</p></div>
-          <div class="ds-card ds-card--subtle"><span class="metric-val">4</span><h3 class="ds-card__title">Soluções integradas</h3><p class="ds-card__body">Aquecimento, filtro de areia, gerador de cloro e desumidificador.</p></div>
-        </div>
-
         <div class="grid-3" data-stagger>
-          <div>
-            <div class="media-frame"><img src="../assets/komeco/komeco-laptop.png" alt="Dimensionador Komeco — Desktop" loading="lazy" /></div>
-            <p class="media-caption">Desktop — painel completo para atendimento interno</p>
+          <div class="ds-card">
+            <h3 class="ds-card__title">Cliente final</h3>
+            <p class="ds-card__body">Quer descobrir qual equipamento serve para a sua piscina sem precisar entender vazão, volume ou potência.</p>
           </div>
-          <div>
-            <div class="media-frame"><img src="../assets/komeco/komeco-tablet.png" alt="Dimensionador Komeco — Tablet" loading="lazy" /></div>
-            <p class="media-caption">Tablet — atendimento consultivo em showroom e visitas</p>
+          <div class="ds-card">
+            <h3 class="ds-card__title">Representante</h3>
+            <p class="ds-card__body">Usa a ferramenta durante a visita, muitas vezes pelo celular, e precisa confiar no resultado para fechar a especificação ali mesmo.</p>
           </div>
-          <div>
-            <div class="media-frame"><img src="../assets/komeco/komeco-phone.png" alt="Dimensionador Komeco — Mobile" loading="lazy" /></div>
-            <p class="media-caption">Mobile — simulação rápida na palma da mão</p>
+          <div class="ds-card">
+            <h3 class="ds-card__title">Vendedor interno</h3>
+            <p class="ds-card__body">Recebe as simulações e precisa de dados certos para montar o orçamento sem voltar ao cliente com perguntas.</p>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- 5. ESTRATÉGIA & INTERFACE -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Estratégia &amp; Interface ]</span>
+          <h2 class="section-title">De quatro ícones soltos para um painel guiado.</h2>
+          <p class="section-subtitle komeco-subtitle--wide">
+            Dividi a tela em duas áreas, cada uma com uma função. À esquerda, a pessoa escolhe o que quer dimensionar. À direita, entende por que vale a pena usar a ferramenta.
+          </p>
+        </div>
+
+        <div class="komeco-grid-5" data-stagger>
+          <div class="ds-card komeco-step-card">
+            <h3 class="ds-card__title">Escolha primeiro</h3>
+            <p class="ds-card__body">Os quatro produtos ficam numa grade 2x2 na lateral vermelha, sempre visíveis e sempre na mesma ordem.</p>
+          </div>
+          <div class="ds-card komeco-step-card">
+            <h3 class="ds-card__title">Promessa clara</h3>
+            <p class="ds-card__body">O título “Dimensione o sistema ideal em poucos cliques” diz para que serve a ferramenta antes de qualquer clique.</p>
+          </div>
+          <div class="ds-card komeco-step-card">
+            <h3 class="ds-card__title">Prova de valor</h3>
+            <p class="ds-card__body">Uma foto real, selos de benefício e cards com indicadores mostram o que a pessoa ganha ao simular.</p>
+          </div>
+          <div class="ds-card komeco-step-card">
+            <h3 class="ds-card__title">Marca no centro</h3>
+            <p class="ds-card__body">Saiu o fundo azul genérico. Entraram o vermelho Komeco, o logo e cards claros, fáceis de ler.</p>
+          </div>
+          <div class="ds-card komeco-step-card">
+            <h3 class="ds-card__title">Qualquer tela</h3>
+            <p class="ds-card__body">O conteúdo se reorganiza no tablet e no celular, as telas que o representante mais usa em campo.</p>
+          </div>
+        </div>
+
+        <div class="komeco-evidence-grid" data-stagger>
+          <div class="ds-card ds-card--subtle komeco-evidence-card">
+            <span class="eyebrow">[ ANTES × DEPOIS ]</span>
+            <h3 class="komeco-evidence-card__title">O que mudou na prática</h3>
+            <p class="ds-card__body">
+              A página passou a explicar, orientar e convencer, e a simulação continuou com o mesmo número de passos. Quatro elementos novos fizeram essa diferença:
+            </p>
+            <div class="komeco-chips">
+              <span class="komeco-chip">Grade 2x2</span>
+              <span class="komeco-chip">Título com benefício</span>
+              <span class="komeco-chip">Prova de valor</span>
+              <span class="komeco-chip">Indicadores</span>
+            </div>
+          </div>
+
+          <div class="ds-card ds-card--subtle komeco-evidence-card">
+            <span class="eyebrow">[ DIRETRIZES DE UX ]</span>
+            <h3 class="komeco-evidence-card__title">Princípios que guiaram o redesign</h3>
+            <div class="komeco-pillars-grid">
+              <div class="komeco-pillar-item">
+                <img class="komeco-pillar-dot" src="../assets/komeco/dot-decisao.svg" alt="" width="10" height="10" aria-hidden="true" />
+                <span>Uma decisão por vez</span>
+              </div>
+              <div class="komeco-pillar-item">
+                <img class="komeco-pillar-dot" src="../assets/komeco/dot-porque.svg" alt="" width="10" height="10" aria-hidden="true" />
+                <span>Mostrar o porquê</span>
+              </div>
+              <div class="komeco-pillar-item">
+                <img class="komeco-pillar-dot" src="../assets/komeco/dot-marca.svg" alt="" width="10" height="10" aria-hidden="true" />
+                <span>Marca gera confiança</span>
+              </div>
+              <div class="komeco-pillar-item">
+                <img class="komeco-pillar-dot" src="../assets/komeco/dot-fluxo.svg" alt="" width="10" height="10" aria-hidden="true" />
+                <span>Mesmo fluxo em toda tela</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. RESULTADOS & RESPONSIVO -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Resultados ]</span>
+          <h2 class="section-title">+40 mil simulações em 6 meses.</h2>
+          <p class="section-subtitle komeco-subtitle">
+            Em toda a sua vida, o simulador antigo somou cerca de 14 mil simulações. O novo dimensionador passou de 40 mil nos primeiros seis meses, com a mesma experiência no computador, no tablet e no celular.
+          </p>
+        </div>
+
+        <div class="grid-4" style="margin-bottom:32px" data-stagger>
+          <div class="ds-card ds-card--dark">
+            <span class="metric-val">+40 mil</span>
+            <h3 class="ds-card__title">Simulações em 6 meses</h3>
+            <p class="ds-card__body">Volume do novo dimensionador nos seis primeiros meses após a entrega.</p>
+          </div>
+          <div class="ds-card ds-card--subtle">
+            <span class="metric-val">14 mil</span>
+            <h3 class="ds-card__title">Simulador antigo</h3>
+            <p class="ds-card__body">Total acumulado de simulações na versão anterior.</p>
+          </div>
+          <div class="ds-card ds-card--subtle">
+            <span class="metric-val">~3x</span>
+            <h3 class="ds-card__title">Quase o triplo</h3>
+            <p class="ds-card__body">Em seis meses, o novo dimensionador chegou perto de triplicar o total acumulado pela versão antiga.</p>
+          </div>
+          <div class="ds-card ds-card--subtle">
+            <span class="metric-val">4</span>
+            <h3 class="ds-card__title">Produtos em um painel</h3>
+            <p class="ds-card__body">Piscina, filtro de areia, gerador de cloro e desumidificador na mesma tela.</p>
+          </div>
+        </div>
+
+        <div class="komeco-stage-wrap komeco-stage-wrap--results" data-reveal="image">
+          <div class="komeco-stage komeco-stage--responsive">
+            <div class="komeco-laptop">
+              <div class="komeco-laptop__bezel">
+                <span class="komeco-laptop__camera" aria-hidden="true"></span>
+                <div class="komeco-laptop__screen">
+                  <img src="../assets/komeco/komeco-laptop.png" alt="Dimensionador Komeco — versão desktop no notebook" loading="lazy" />
+                </div>
+              </div>
+              <div class="komeco-laptop__base" aria-hidden="true">
+                <span class="komeco-laptop__notch"></span>
+              </div>
+            </div>
+
+            <div class="komeco-tablet">
+              <span class="komeco-tablet__camera" aria-hidden="true"></span>
+              <div class="komeco-tablet__screen">
+                <img src="../assets/komeco/komeco-tablet.png" alt="Dimensionador Komeco — versão responsiva no tablet" loading="lazy" />
+              </div>
+            </div>
+
+            <div class="komeco-phone">
+              <span class="komeco-phone__island" aria-hidden="true"></span>
+              <div class="komeco-phone__screen">
+                <img src="../assets/komeco/komeco-phone.png" alt="Dimensionador Komeco — versão responsiva no celular" loading="lazy" />
+              </div>
+            </div>
+          </div>
+          <p class="media-caption">O novo dimensionador no notebook, no tablet e no celular. No desktop, escolha e benefícios ficam lado a lado; no tablet, a grade de produtos sobe para o topo.</p>
+        </div>
+
+        <div class="komeco-conclusion" data-reveal>
+          <div class="komeco-conclusion__text">
+            <span class="eyebrow">[ CONCLUSÃO ]</span>
+            <p class="komeco-conclusion__body">
+              Antes, o dimensionador só funcionava para quem já sabia o que queria. Seis meses depois do lançamento, passou de 40 mil simulações, quase o triplo do que a versão antiga somou em toda a sua vida. Hoje ele explica a ferramenta, ajuda o cliente a escolher e dá ao representante e ao vendedor uma base confiável para o orçamento.
+            </p>
+          </div>
+          <div class="komeco-conclusion__source">
+            <span class="komeco-conclusion__source-label">SIMULADOR NO AR</span>
+            <a class="komeco-conclusion__source-link" href="https://www.komeco.com.br/simulador-bomba-de-calor/" target="_blank" rel="noreferrer">komeco.com.br/simulador-bomba-de-calor</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PRÓXIMOS PASSOS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">[ Próximos Passos ]</span>
+          <h2 class="section-title">O que eu levaria para a próxima versão.</h2>
+          <p class="section-subtitle komeco-subtitle">
+            A entrega foi visual, então ainda há espaço para evoluir. Estes são os pontos que eu priorizaria, junto com duas métricas que o volume sozinho não mostra: quantas simulações chegam ao fim e quantas viram orçamento.
+          </p>
+        </div>
+
+        <div class="komeco-grid-5" data-stagger>
+          <div class="ds-card komeco-step-card">
+            <h3 class="ds-card__title">Resumo para enviar</h3>
+            <p class="ds-card__body">Gerar um resumo da simulação em PDF ou link para o representante enviar pelo WhatsApp.</p>
+          </div>
+          <div class="ds-card komeco-step-card">
+            <h3 class="ds-card__title">Simulações salvas</h3>
+            <p class="ds-card__body">Permitir que representante e vendedor guardem e retomem simulações de cada cliente.</p>
+          </div>
+          <div class="ds-card komeco-step-card">
+            <h3 class="ds-card__title">Produto no topo do celular</h3>
+            <p class="ds-card__body">No mobile, trazer a grade de produtos para antes da foto, como no tablet, e simular com um toque.</p>
+          </div>
+          <div class="ds-card komeco-step-card">
+            <h3 class="ds-card__title">Acessibilidade</h3>
+            <p class="ds-card__body">Garantir contraste dos textos sobre o vermelho, foco visível e área de toque de 44 px nos cards.</p>
+          </div>
+          <div class="ds-card komeco-step-card">
+            <h3 class="ds-card__title">Dados para vendas</h3>
+            <p class="ds-card__body">Enviar a simulação concluída para o CRM, com os dados do cliente, para o vendedor dar sequência.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. NEXT CASE BAND -->
     <section class="next-case-band">
       <div class="container" data-reveal>
         <div class="next-case-card">
@@ -175,6 +379,7 @@
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/main.js"></script>
 </body>
 </html>

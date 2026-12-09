@@ -1,0 +1,840 @@
+/* ============================================================
+   Case Study — Consórcios Sicredi (Figma 24:2643 parity)
+   Prefix: .sicredi-*
+   ============================================================ */
+
+/* 1. Case Hero (30:2647) */
+.sicredi-hero {
+  padding-top: 68px;
+  padding-bottom: 48px;
+  background: var(--color-bg-canvas);
+}
+
+.sicredi-hero__top {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.sicredi-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.sicredi-hero__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.48px;
+  color: var(--color-ink-muted);
+}
+
+.sicredi-badge-lime {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: var(--color-accent-lime);
+  color: var(--color-ink-primary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.sicredi-badge-subtle {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-hair);
+  color: var(--color-ink-primary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.sicredi-hero__title {
+  font-size: clamp(40px, 6.1vw, 88px);
+  font-weight: 400;
+  line-height: 1.045;
+  letter-spacing: -0.04em;
+  color: var(--color-ink-primary);
+}
+
+.sicredi-hero__lead {
+  font-size: clamp(17px, 1.55vw, 22px);
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--color-ink-muted);
+  max-width: 960px;
+}
+
+.sicredi-specs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  padding: 26px 0;
+  border-top: 1px solid var(--color-border-hair);
+  border-bottom: 1px solid var(--color-border-hair);
+}
+
+.sicredi-spec {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.sicredi-spec__label {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--color-ink-muted);
+  line-height: normal;
+}
+
+.sicredi-spec__val {
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--color-ink-primary);
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+/* 2. Hero Visual — Omnichannel (30:2670) */
+.sicredi-hero-visual {
+  padding-bottom: 72px;
+  background: var(--color-bg-canvas);
+}
+
+.sicredi-hero-visual__frame {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-border-hair);
+  overflow: hidden;
+  background: var(--color-bg-subtle);
+  aspect-ratio: 1360 / 722;
+}
+
+.sicredi-hero-visual__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sicredi-hero-visual__caption {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--color-ink-muted);
+}
+
+/* 3. Section 01 — Pesquisa & Descoberta (30:2675) */
+.sicredi-research {
+  padding-bottom: 80px;
+  background: var(--color-bg-canvas);
+}
+
+.sicredi-research__header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  padding-top: 36px;
+  border-top: 1px solid var(--color-border-hair);
+  margin-bottom: 44px;
+}
+
+.sicredi-research__left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.sicredi-section-label {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+  color: var(--color-ink-muted);
+}
+
+.sicredi-research__quote {
+  font-size: clamp(26px, 2.5vw, 36px);
+  font-weight: 400;
+  line-height: 1.17;
+  letter-spacing: -0.03em;
+  color: var(--color-ink-primary);
+  max-width: 580px;
+}
+
+.sicredi-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 28px;
+  min-width: 0;
+}
+
+.sicredi-method-row {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 12px;
+  align-items: start;
+  font-size: 15px;
+}
+
+.sicredi-method-row__title {
+  font-weight: 500;
+  color: var(--color-ink-primary);
+  line-height: 1.45;
+}
+
+.sicredi-method-row__desc {
+  font-weight: 400;
+  color: var(--color-ink-muted);
+  line-height: 22px;
+}
+
+/* Key Insights Table (30:2693) */
+.sicredi-insights {
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-hair);
+  border-radius: var(--radius-card);
+  padding: 24px 32px 16px;
+}
+
+.sicredi-insight-row {
+  display: grid;
+  grid-template-columns: 1fr 160px 360px;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--color-border-hair);
+}
+
+.sicredi-insight-row--head {
+  padding-top: 0;
+  padding-bottom: 14px;
+  font-size: 13px;
+  color: var(--color-ink-muted);
+}
+
+.sicredi-insight-row__text {
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--color-ink-primary);
+}
+
+.sicredi-insight-row__pct {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.sicredi-pct-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 4px;
+  background: var(--color-accent-lime);
+  color: var(--color-ink-primary);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.sicredi-insight-row__impact {
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--color-ink-muted);
+}
+
+/* 4. Section 02 — Processo & Arquitetura (30:2741) */
+.sicredi-process {
+  background: var(--color-bg-subtle);
+  border-top: 1px solid var(--color-border-hair);
+  border-bottom: 1px solid var(--color-border-hair);
+  padding: 72px 0 80px;
+}
+
+.sicredi-process__head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 44px;
+}
+
+.sicredi-process__title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sicredi-process__label {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--color-ink-muted);
+}
+
+.sicredi-section-title {
+  font-size: clamp(28px, 3.05vw, 44px);
+  font-weight: 400;
+  line-height: 1.09;
+  letter-spacing: -0.03em;
+  color: var(--color-ink-primary);
+}
+
+.sicredi-process__meta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+}
+
+.sicredi-process__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.sicredi-artifact {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.sicredi-artifact__media {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-border-hair);
+  overflow: hidden;
+  background: var(--color-bg-canvas);
+  aspect-ratio: 672 / 370;
+}
+
+.sicredi-artifact__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sicredi-artifact__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: normal;
+  color: var(--color-ink-muted);
+}
+
+.sicredi-artifact__title {
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--color-ink-primary);
+}
+
+.sicredi-artifact__desc {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 23px;
+  color: var(--color-ink-muted);
+}
+
+/* 5. Section 03 — Solução & Interface (30:2758) */
+.sicredi-solution {
+  padding: 80px 0;
+  background: var(--color-bg-canvas);
+}
+
+.sicredi-solution__intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 44px;
+}
+
+.sicredi-solution__left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.sicredi-solution__left .sicredi-section-title {
+  max-width: 580px;
+}
+
+.sicredi-solution__right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 24px;
+  min-width: 0;
+}
+
+.sicredi-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sicredi-pillar-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border-hair);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: normal;
+  color: var(--color-ink-primary);
+}
+
+.sicredi-solution__desc {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  color: var(--color-ink-muted);
+  max-width: 640px;
+}
+
+.sicredi-stepper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.sicredi-step-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--color-bg-canvas);
+  border: 1px solid var(--color-border-hair);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: normal;
+  color: var(--color-ink-primary);
+}
+
+.sicredi-step-pill--active {
+  background: var(--color-accent-lime);
+  font-weight: 500;
+}
+
+.sicredi-showcase {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.sicredi-showcase__frame {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-border-hair);
+  overflow: hidden;
+  background: var(--color-bg-subtle);
+  aspect-ratio: 672 / 680;
+}
+
+.sicredi-showcase__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 6. Section 04 — Resultados & Impacto + Next Case (30:2786) */
+.sicredi-results {
+  background: #121315;
+  color: var(--color-ink-inverse);
+  padding: 80px 0 64px;
+}
+
+.sicredi-results__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.sicredi-results__title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sicredi-results__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: normal;
+  letter-spacing: 0.72px;
+  color: var(--color-accent-lime);
+}
+
+.sicredi-results__title {
+  font-size: clamp(28px, 3.33vw, 48px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--color-ink-inverse);
+}
+
+.sicredi-kpis {
+  display: flex;
+  align-items: flex-start;
+  gap: 44px;
+  flex-shrink: 0;
+}
+
+.sicredi-kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sicredi-kpi__val {
+  font-size: clamp(28px, 2.8vw, 40px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--color-accent-lime);
+}
+
+.sicredi-kpi__label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: normal;
+  color: #a0a09c;
+}
+
+.sicredi-tables {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.sicredi-table-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-card);
+  padding: 24px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.sicredi-table-card__title {
+  font-size: 17px;
+  font-weight: 500;
+  line-height: normal;
+  color: var(--color-ink-inverse);
+  margin-bottom: 14px;
+}
+
+.sicredi-metric-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.sicredi-metric-row__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.sicredi-metric-row__name {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--color-ink-inverse);
+}
+
+.sicredi-metric-row__range {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.35;
+  color: #9c9c98;
+}
+
+.sicredi-metric-row__delta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: normal;
+  color: var(--color-accent-lime);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Next Case Card inside Dark Section (30:2898) */
+.sicredi-next-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-card);
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.sicredi-next-card:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.sicredi-next-card:hover .btn--lime {
+  background: var(--color-accent-lime-hover);
+  transform: translateY(-2px);
+}
+
+.sicredi-next-card:hover .btn--lime svg {
+  transform: translateX(4px);
+}
+
+.sicredi-next-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.sicredi-next-card__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--color-accent-lime);
+}
+
+.sicredi-next-card__title {
+  font-size: clamp(20px, 2vw, 28px);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--color-ink-inverse);
+}
+
+/* ============================================================
+   Responsive — Tablet (<= 1080px / 960px) & Mobile (<= 600px)
+   ============================================================ */
+@media (max-width: 1080px) {
+  .sicredi-results__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sicredi-tables {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .sicredi-hero {
+    padding-top: 48px;
+    padding-bottom: 40px;
+  }
+
+  .sicredi-specs {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .sicredi-hero-visual {
+    padding-bottom: 56px;
+  }
+
+  .sicredi-research {
+    padding-bottom: 64px;
+  }
+
+  .sicredi-research__header {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .sicredi-methods {
+    padding-top: 0;
+  }
+
+  .sicredi-insights {
+    padding: 20px 24px 12px;
+  }
+
+  .sicredi-insight-row {
+    grid-template-columns: 1fr 100px 240px;
+  }
+
+  .sicredi-process {
+    padding: 56px 0 64px;
+  }
+
+  .sicredi-process__head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+
+  .sicredi-process__meta {
+    white-space: normal;
+  }
+
+  .sicredi-solution {
+    padding: 64px 0;
+  }
+
+  .sicredi-solution__intro {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+
+  .sicredi-solution__right {
+    padding-top: 0;
+  }
+
+  .sicredi-results {
+    padding: 64px 0 56px;
+  }
+
+  .sicredi-next-card {
+    padding: 32px;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 720px) {
+  .sicredi-tables {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .sicredi-hero {
+    padding-top: 36px;
+    padding-bottom: 32px;
+  }
+
+  .sicredi-hero__top {
+    margin-bottom: 28px;
+  }
+
+  .sicredi-specs {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 20px 0;
+  }
+
+  .sicredi-hero-visual {
+    padding-bottom: 44px;
+  }
+
+  .sicredi-research {
+    padding-bottom: 48px;
+  }
+
+  .sicredi-method-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .sicredi-insights {
+    padding: 16px 20px 12px;
+  }
+
+  .sicredi-insight-row--head {
+    display: none;
+  }
+
+  .sicredi-insight-row {
+    grid-template-columns: 1fr auto;
+    gap: 6px 12px;
+    padding: 14px 0;
+  }
+
+  .sicredi-insight-row__text {
+    font-size: 15px;
+  }
+
+  .sicredi-insight-row__impact {
+    grid-column: 1 / -1;
+    font-size: 13px;
+  }
+
+  .sicredi-process {
+    padding: 48px 0;
+  }
+
+  .sicredi-process__grid,
+  .sicredi-showcase {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .sicredi-artifact__title {
+    font-size: 19px;
+  }
+
+  .sicredi-solution {
+    padding: 48px 0;
+  }
+
+  .sicredi-solution__desc {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .sicredi-results {
+    padding: 48px 0 40px;
+  }
+
+  .sicredi-results__header {
+    margin-bottom: 32px;
+  }
+
+  .sicredi-kpis {
+    flex-wrap: wrap;
+    gap: 20px 28px;
+  }
+
+  .sicredi-tables {
+    margin-bottom: 32px;
+  }
+
+  .sicredi-table-card {
+    padding: 20px 20px 16px;
+  }
+
+  .sicredi-next-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+    gap: 20px;
+  }
+}

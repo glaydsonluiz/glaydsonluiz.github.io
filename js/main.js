@@ -5,19 +5,24 @@
 (() => {
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // 1. Inject Editorial Curtain overlay if not present
+  // 1. Inject Editorial Curtain overlay if not present (1s lime preloader + giant case title)
   let curtain = document.querySelector('.page-curtain');
   if (!curtain) {
     curtain = document.createElement('div');
     curtain.className = 'page-curtain';
     curtain.setAttribute('aria-hidden', 'true');
     curtain.innerHTML = `
-      <div class="page-curtain__lime"></div>
       <div class="page-curtain__bg"></div>
-      <div class="page-curtain__label"></div>
+      <div class="page-curtain__lime"></div>
+      <div class="page-curtain__content">
+        <span class="page-curtain__kicker"></span>
+        <span class="page-curtain__label"></span>
+      </div>
+      <div class="page-curtain__bar"><div class="page-curtain__bar-fill"></div></div>
     `;
     document.body.prepend(curtain);
   }
+  const curtainKicker = curtain.querySelector('.page-curtain__kicker');
   const curtainLabel = curtain.querySelector('.page-curtain__label');
 
   // Play enter animation on page load
@@ -35,7 +40,7 @@
     }
   });
 
-  // Intercept internal page links for smooth Editorial Curtain page-break transition
+  // Intercept internal page links for smooth 1s lime preloader transition with giant title
   document.addEventListener('click', (e) => {
     const link = e.target.closest('a[href]');
     if (!link) return;
@@ -45,14 +50,22 @@
     if (prefersReduced) return;
 
     e.preventDefault();
-    const label = link.dataset.transitionLabel || link.textContent.trim().replace(/[→↗←]/g, '').trim() || 'CARREGANDO';
-    if (curtainLabel) curtainLabel.textContent = `[ ${label} ]`;
+    const isEn = document.documentElement.lang.toLowerCase().startsWith('en');
+    const isCaseLink = /(?:^|\/)cases\//.test(href) || /\/cases\//.test(window.location.pathname) && /\.html$/.test(href) && !href.includes('index') && !href.includes('trabalhos') && !href.includes('sobre');
+    const rawLabel = link.dataset.transitionLabel || link.textContent.trim().replace(/[→↗←]/g, '').trim() || (isEn ? 'Loading' : 'Carregando');
+    const label = (window.__castroTranslateLabel ? window.__castroTranslateLabel(rawLabel) : rawLabel);
+    if (curtainKicker) {
+      curtainKicker.textContent = isCaseLink
+        ? (isEn ? '[ Opening case study ]' : '[ Abrindo case ]')
+        : (isEn ? '[ Loading ]' : '[ Carregando ]');
+    }
+    if (curtainLabel) curtainLabel.textContent = label;
     curtain.classList.remove('is-entering');
     curtain.classList.add('is-leaving');
 
     window.setTimeout(() => {
       window.location.href = href;
-    }, 540);
+    }, 1050);
   });
 
   // 2. Scroll Reveal Observer
@@ -119,5 +132,64 @@
         });
       });
     });
+  }
+  // 6. Name effect: on hover/tap, "Glaydson" slides in from the left and "Castro" from the right
+  //    (hairlines draw with them); while moving, letters near the cursor lift and shift to a subtle green.
+  const nameWrap = document.querySelector('.wordmark-text--name');
+  const firstEl = document.querySelector('.wordmark-first');
+  const lastEl = document.querySelector('.wordmark-last');
+  if (nameWrap && firstEl && lastEl) {
+    const split = (el) => {
+      const text = el.textContent;
+      el.setAttribute('aria-label', text);
+      el.innerHTML = [...text].map((c) => `<span class="ch" aria-hidden="true">${c}</span>`).join('');
+      return [...el.querySelectorAll('.ch')];
+    };
+    const firstChars = split(firstEl);
+    const lastChars = split(lastEl);
+    const allChars = [...firstChars, ...lastChars];
+
+    let entering = false;
+    const play = () => {
+      if (prefersReduced || entering) return;
+      entering = true;
+      const ease = 'cubic-bezier(0.16, 1, 0.3, 1)';
+      const anims = [];
+      firstChars.forEach((c, i) => {
+        anims.push(c.animate(
+          [{ transform: 'translateX(-0.6em)', opacity: 0 }, { transform: 'translateX(0)', opacity: 1 }],
+          { duration: 650, delay: i * 55, easing: ease, fill: 'backwards' }));
+      });
+      // Castro enters from the right: the last letter appears first
+      lastChars.forEach((c, j) => {
+        anims.push(c.animate(
+          [{ transform: 'translateX(0.6em)', opacity: 0 }, { transform: 'translateX(0)', opacity: 1 }],
+          { duration: 650, delay: (lastChars.length - 1 - j) * 55, easing: ease, fill: 'backwards' }));
+      });
+      const drawLine = (el, pseudo) => el.animate(
+        [{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }],
+        { duration: 700, delay: 120, easing: ease, fill: 'backwards', pseudoElement: pseudo });
+      try {
+        anims.push(drawLine(firstEl, '::after'));
+        anims.push(drawLine(lastEl, '::before'));
+      } catch (e) { /* pseudoElement animations unsupported: lines simply stay visible */ }
+      Promise.allSettled(anims.map((a) => a.finished)).then(() => { entering = false; });
+    };
+
+    const radius = () => nameWrap.getBoundingClientRect().width * 0.16;
+    const follow = (e) => {
+      const r = radius();
+      allChars.forEach((c) => {
+        const b = c.getBoundingClientRect();
+        const d = Math.abs(e.clientX - (b.left + b.width / 2));
+        c.style.setProperty('--lift', Math.max(0, 1 - d / r).toFixed(3));
+      });
+    };
+    const reset = () => allChars.forEach((c) => c.style.setProperty('--lift', 0));
+
+    nameWrap.addEventListener('pointerenter', (e) => { play(); follow(e); });
+    nameWrap.addEventListener('pointermove', follow);
+    nameWrap.addEventListener('pointerleave', reset);
+    nameWrap.addEventListener('pointerdown', (e) => { play(); follow(e); });
   }
 })();

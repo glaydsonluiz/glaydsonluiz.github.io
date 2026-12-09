@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Case Portal Finottato — Design System com 44 variáveis, 62 páginas e 186 interfaces responsivas." />
+  <meta name="description" content="Case Portal Finottato — Design System em Atomic Design com 44 variáveis, 62 páginas e 186 interfaces responsivas." />
   <title>Portal Finottato — Glaydson de Castro</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/tokens.css" />
   <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/case-finottato.css" />
   <link rel="stylesheet" href="../css/animations.css" />
 </head>
 <body>
@@ -46,120 +47,171 @@
   </aside>
 
   <main>
-    <section class="case-hero">
-      <div class="container">
-        <div class="case-hero__tags hero-enter">
-          <span class="eyebrow">[ Product Design · Design System ]</span>
-          <span class="pill-lime">62 PÁGINAS · 186 INTERFACES · 3 BREAKPOINTS</span>
+    <!-- 1. Hero (35:2682) -->
+    <section class="finottato-hero">
+      <div class="container finottato-hero__inner">
+        <div class="finottato-hero__meta hero-enter">
+          <span class="finottato-hero__eyebrow">[ PRODUCT DESIGN · DESIGN SYSTEM ]</span>
+          <span class="finottato-badge">186 INTERFACES · 62 PÁGINAS · 3 BREAKPOINTS</span>
         </div>
-        <h1 class="case-hero__title hero-enter-2">Portal Finottato</h1>
-        <p class="case-hero__lead hero-enter-3">
-          Transformação de um site institucional fragmentado em uma plataforma unificada de negócios, sustentada por um Design System vivo com 44 variáveis, padrões responsivos e documentação completa em ~3 meses.
+        <h1 class="finottato-hero__title hero-enter-2">Portal Finottato</h1>
+        <p class="finottato-hero__lead hero-enter-3">
+          Como o site institucional da Finottato virou uma plataforma de negócio. Em 3 meses, fizemos discovery, cocriação e um Design System em Atomic Design que organiza 62 páginas e 186 interfaces responsivas.
         </p>
-        <div class="case-meta-grid hero-enter-3">
-          <div class="case-meta-item"><span class="eyebrow">[ Cliente ]</span><span class="case-meta-item__val">Finottato Revestimentos</span></div>
-          <div class="case-meta-item"><span class="eyebrow">[ Papel ]</span><span class="case-meta-item__val">Product Designer · Design System</span></div>
-          <div class="case-meta-item"><span class="eyebrow">[ Escala ]</span><span class="case-meta-item__val">62 páginas · 186 telas</span></div>
-          <div class="case-meta-item"><span class="eyebrow">[ Breakpoints ]</span><span class="case-meta-item__val">Desktop · Tablet · Mobile</span></div>
+        <div class="finottato-specs hero-enter-3">
+          <div class="finottato-specs__item">
+            <span class="finottato-specs__label">[ Cliente ]</span>
+            <span class="finottato-specs__val">Finottato · Revestimentos</span>
+          </div>
+          <div class="finottato-specs__item">
+            <span class="finottato-specs__label">[ Papel ]</span>
+            <span class="finottato-specs__val">Product Designer · Design Systems</span>
+          </div>
+          <div class="finottato-specs__item">
+            <span class="finottato-specs__label">[ Escala ]</span>
+            <span class="finottato-specs__val">62 páginas · 186 interfaces</span>
+          </div>
+          <div class="finottato-specs__item">
+            <span class="finottato-specs__label">[ Breakpoints ]</span>
+            <span class="finottato-specs__val">Desktop 1440 · Tablet 1024 · Mobile 430</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="case-hero-visual">
+    <!-- 2. Hero Visual (35:2702) -->
+    <section class="finottato-hero-visual">
       <div class="container">
-        <div class="media-frame" data-reveal="image">
-          <img src="../assets/finottato/finottato-home.jpg" alt="Portal Finottato — Home V2" />
+        <div class="finottato-hero-visual__frame" data-reveal="image">
+          <img src="../assets/finottato/finottato-home.jpg" alt="Nova Home Institucional V2: Produtos, Simulador de Ambientes e Universidade Finottato" />
         </div>
-        <p class="media-caption">Nova Home — Portal Finottato com arquitetura orientada a negócios e especificação técnica</p>
+        <p class="finottato-caption">NOVA HOME INSTITUCIONAL V2: PRODUTOS, SIMULADOR DE AMBIENTES E UNIVERSIDADE FINOTTATO</p>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container editorial-split" style="margin-bottom:0" data-reveal>
-        <div>
-          <span class="eyebrow">[ Contexto ]</span>
-          <h2 class="section-title" style="margin-top:8px">De um site fragmentado a uma plataforma única.</h2>
-        </div>
-        <p class="section-subtitle">
-          Produtos, conteúdo institucional, suporte técnico, Universidade Finottato e oportunidades comerciais estavam espalhados em fluxos desconexos. Unificamos toda a arquitetura em blocos universais reutilizáveis, prontos para manutenção contínua.
-        </p>
-      </div>
-    </section>
-
-    <!-- DESIGN SYSTEM EVIDENCE (Matches our refined 2x2 Figma 168:353!) -->
-    <section class="section section--subtle">
+    <!-- 3. Contexto (35:2705) -->
+    <section class="finottato-contexto">
       <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="eyebrow">[ Foundations, Tokens & Atomic Design ]</span>
-          <h2 class="section-title">Da fundação à interface: 44 variáveis conectadas a componentes reais.</h2>
-        </div>
-
-        <div class="grid-2" style="margin-bottom:32px" data-stagger>
-          <div class="ds-card">
-            <div class="ds-card__top">
-              <h3 class="ds-card__title">Cores semânticas</h3>
-              <span class="pill-lime">11 variáveis</span>
-            </div>
-            <p class="ds-card__mono">background/page · text/primary · action/primary · status/danger</p>
+        <div class="finottato-contexto__row" data-reveal>
+          <div class="finottato-contexto__left">
+            <span class="finottato-section-label">[ Contexto &amp; Arquitetura ]</span>
+            <h2 class="finottato-contexto__title">De um site fragmentado a uma plataforma única.</h2>
           </div>
-          <div class="ds-card">
-            <div class="ds-card__top">
-              <h3 class="ds-card__title">Escala de espaço</h3>
-              <span class="pill-lime">12 variáveis</span>
-            </div>
-            <p class="ds-card__mono">4 · 8 · 12 · 16 · 20 · 24 · 32 · 40px</p>
-          </div>
-          <div class="ds-card">
-            <div class="ds-card__top">
-              <h3 class="ds-card__title">Escala de raio</h3>
-              <span class="pill-lime">4 variáveis</span>
-            </div>
-            <p class="ds-card__mono">sm 4 · md 8 · lg 16 · pill 999px</p>
-          </div>
-          <div class="ds-card">
-            <div class="ds-card__top">
-              <h3 class="ds-card__title">Primitives</h3>
-              <span class="pill-lime">17 variáveis</span>
-            </div>
-            <p class="ds-card__mono">color/* · typography/* (Work Sans) · sizing/*</p>
-          </div>
-        </div>
-
-        <div class="grid-2" data-stagger>
-          <div>
-            <div class="media-frame"><img src="../assets/finottato/finottato-ds.jpg" alt="Foundations: cores semânticas e escala Work Sans" loading="lazy" /></div>
-            <p class="media-caption">Foundations: cores semânticas e escala Work Sans (Figma DS)</p>
-          </div>
-          <div>
-            <div class="media-frame"><img src="../assets/finottato/finottato-simulator.jpg" alt="Simulador de ambientes: pisos vinílicos por espaço" loading="lazy" /></div>
-            <p class="media-caption">Simulador de ambientes: pisos vinílicos por espaço</p>
+          <div class="finottato-contexto__right">
+            <p class="finottato-contexto__lead">
+              Produtos, conteúdo institucional, suporte técnico, capacitação (Universidade Finottato) e oportunidades comerciais estavam em páginas soltas, cada uma com uma linguagem visual diferente.
+            </p>
+            <p class="finottato-contexto__body">
+              O portal passou a ser tratado como ferramenta de venda. Foundations, componentes com todos os estados, padrões responsivos e blocos reutilizáveis acabaram com as decisões caso a caso e viraram um Design System documentado, que o time consegue manter e ampliar.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container editorial-split" style="align-items:center;margin-bottom:0">
-        <div data-reveal style="display:flex;flex-direction:column;gap:24px">
-          <div>
-            <span class="eyebrow">[ Escala & Entrega ]</span>
-            <h2 class="section-title" style="margin-top:8px">62 páginas, 186 interfaces e um sistema documentado.</h2>
+    <!-- 3.5. Vídeo de Lançamento do Novo Site (WebP animado) -->
+    <section class="finottato-motion">
+      <div class="container">
+        <div class="finottato-motion__head" data-reveal>
+          <span class="finottato-section-label">[ Lançamento · Novo Portal em Movimento ]</span>
+          <span class="finottato-badge">LANÇAMENTO DO NOVO SITE</span>
+        </div>
+        <div class="finottato-motion__frame" data-reveal="image">
+          <img src="../assets/finottato/finottato-launch.webp" alt="Lançamento do novo site da Finottato em movimento" loading="lazy" />
+        </div>
+        <p class="finottato-caption">LANÇAMENTO DO NOVO PORTAL FINOTTATO: NAVEGAÇÃO, CATÁLOGO DE PRODUTOS E SIMULADOR EM MOVIMENTO</p>
+      </div>
+    </section>
+
+    <!-- 4. Design System Evidence (35:2713) -->
+    <section class="finottato-ds">
+      <div class="container finottato-ds__inner">
+        <span class="finottato-section-label" data-reveal>[ Foundations, Tokens &amp; Atomic Design ]</span>
+        <h2 class="finottato-ds__title" data-reveal>Da fundação à interface: 44 variáveis conectadas a componentes reais.</h2>
+
+        <div class="finottato-token-grid" data-stagger>
+          <div class="finottato-token-card">
+            <div class="finottato-token-card__top">
+              <h3 class="finottato-token-card__title">Cores semânticas</h3>
+              <span class="finottato-token-card__cnt">11 variáveis</span>
+            </div>
+            <p class="finottato-token-card__mono">background/page · text/primary · action/primary · status/danger</p>
           </div>
-          <div class="grid-3">
-            <div class="ds-card ds-card--subtle"><span class="metric-val">62</span><span class="ds-card__body">páginas mapeadas</span></div>
-            <div class="ds-card ds-card--subtle"><span class="metric-val">186</span><span class="ds-card__body">telas responsivas</span></div>
-            <div class="ds-card ds-card--subtle"><span class="metric-val">3</span><span class="ds-card__body">breakpoints</span></div>
+          <div class="finottato-token-card">
+            <div class="finottato-token-card__top">
+              <h3 class="finottato-token-card__title">Escala de espaço</h3>
+              <span class="finottato-token-card__cnt">12 variáveis</span>
+            </div>
+            <p class="finottato-token-card__mono">4 · 8 · 12 · 16 · 20 · 24 · 32 · 40px</p>
+          </div>
+          <div class="finottato-token-card">
+            <div class="finottato-token-card__top">
+              <h3 class="finottato-token-card__title">Escala de raio</h3>
+              <span class="finottato-token-card__cnt">4 variáveis</span>
+            </div>
+            <p class="finottato-token-card__mono">sm 4 · md 8 · lg 16 · pill 999px</p>
+          </div>
+          <div class="finottato-token-card">
+            <div class="finottato-token-card__top">
+              <h3 class="finottato-token-card__title">Primitives</h3>
+              <span class="finottato-token-card__cnt">17 variáveis</span>
+            </div>
+            <p class="finottato-token-card__mono">color/* · typography/* (Work Sans) · sizing/*</p>
           </div>
         </div>
-        <div class="media-frame" data-reveal="image">
-          <img src="../assets/finottato/finottato-mobile-card.jpg" alt="Finottato Mobile Product Card" loading="lazy" />
+
+        <div class="finottato-ds-visuals" data-stagger>
+          <div class="finottato-ds-visuals__item">
+            <div class="finottato-ds-visuals__frame">
+              <img src="../assets/finottato/finottato-ds.jpg" alt="Foundations: cores semânticas e escala Work Sans (Figma DS)" loading="lazy" />
+            </div>
+            <p class="finottato-caption">FOUNDATIONS: CORES SEMÂNTICAS E ESCALA WORK SANS (FIGMA DS)</p>
+          </div>
+          <div class="finottato-ds-visuals__item">
+            <div class="finottato-ds-visuals__frame">
+              <img src="../assets/finottato/finottato-simulator.jpg" alt="Simulador de ambientes: pisos vinílicos por espaço" loading="lazy" />
+            </div>
+            <p class="finottato-caption">SIMULADOR DE AMBIENTES: PISOS VINÍLICOS POR ESPAÇO</p>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- 5. Escala (35:2748) -->
+    <section class="finottato-escala">
+      <div class="container">
+        <div class="finottato-escala__row">
+          <div class="finottato-escala__metrics" data-reveal>
+            <span class="finottato-section-label">[ Resultado &amp; Escala do Sistema ]</span>
+            <h2 class="finottato-escala__title">
+              62 páginas. 186 interfaces.<br />Um sistema documentado.
+            </h2>
+            <div class="finottato-kpis">
+              <div class="finottato-kpi">
+                <span class="finottato-kpi__val">62</span>
+                <span class="finottato-kpi__label">páginas estruturadas</span>
+              </div>
+              <div class="finottato-kpi">
+                <span class="finottato-kpi__val">186</span>
+                <span class="finottato-kpi__label">interfaces responsivas</span>
+              </div>
+              <div class="finottato-kpi">
+                <span class="finottato-kpi__val">3</span>
+                <span class="finottato-kpi__label">breakpoints principais</span>
+              </div>
+            </div>
+          </div>
+          <div class="finottato-escala__media" data-reveal="image">
+            <img src="../assets/finottato/finottato-mobile-card.jpg" alt="Finottato Mobile Product Card" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Next Case Band (35:2764) -->
     <section class="next-case-band">
       <div class="container" data-reveal>
-        <div class="next-case-card">
+        <div class="next-case-card finottato-next-card">
           <div class="next-case-card__info">
             <span class="next-case-card__eyebrow">[ PRÓXIMO CASE ]</span>
             <h2 class="next-case-card__title">Agrovia Smart Farming: Web Design para agritech</h2>
@@ -184,6 +236,7 @@
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/main.js"></script>
 </body>
 </html>
